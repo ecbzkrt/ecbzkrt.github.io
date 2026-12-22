@@ -37,7 +37,14 @@
     .section-head p{color:var(--muted);font-size:13px}
     .books{display:grid;grid-template-columns:1fr 1fr;gap:28px}
     .book{background:linear-gradient(145deg,#1c1b19,#131313);border:1px solid var(--line);padding:22px;display:grid;grid-template-columns:minmax(130px,.82fr) 1fr;gap:25px;align-items:center}
-    .book img{width:100%;height:320px;object-fit:cover;object-position:center;box-shadow:0 12px 30px #0008}
+  .book img{
+  width:100%;
+  height:320px;
+  object-fit:contain;
+  object-position:center;
+  background:#0d0d0d;
+  box-shadow:0 12px 30px #0008;
+}
     .book-no{font-size:10px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
     .book h3{font-size:38px;margin:9px 0 3px}
     .series{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:18px}
@@ -58,6 +65,70 @@
       .book img{height:275px}.book h3{font-size:33px}
     }
     @media(max-width:390px){.book{grid-template-columns:1fr}.book img{height:350px;object-fit:contain;background:#0d0d0d}.book-copy{text-align:center}}
+    
+/* Kitap tanıtımları */
+.book-description {
+  color: #c0b9af;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 18px 0;
+}
+
+.book-quote {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 20px 0;
+  padding-left: 14px;
+  border-left: 1px solid var(--gold);
+}
+
+.book .buy {
+  margin-top: 5px;
+}
+
+.series-intro {
+  max-width: 790px;
+  margin: 0 auto 48px;
+  text-align: center;
+  color: #bdb6ac;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.series-intro strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.series-quote {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-style: italic;
+  text-align: center;
+  margin: 45px auto 0;
+  max-width: 750px;
+}
+
+.book h3 {
+  line-height: 1.1;
+}
+
+@media(max-width:760px) {
+  .book-description {
+    font-size: 13px;
+  }
+  .book-quote {
+    font-size: 19px;
+  }
+  .series-intro {
+    font-size: 13px;
+    margin-bottom: 30px;
+  }
+}
   </style>
 </head>
 <body>
@@ -84,36 +155,127 @@
         </div>
       </section>
 
-      <section class="section" id="kitaplar">
-        <div class="section-head">
-          <div class="eyebrow">Yırtılmış Günlüğün İçindekiler</div>
-          <h2>Kitaplar</h2>
-          <p>Serinin kitaplarını inceleyin ve satış sayfasına ulaşın.</p>
+      
+<section class="section" id="kitaplar">
+  <div class="section-head">
+    <div class="eyebrow">Yırtılmış Günlüğün İçindekiler</div>
+    <h2>Kitaplar</h2>
+    <p>Her sayfada başka bir sır, her hikâyede unutulmaz bir iz.</p>
+  </div>
+
+  <div class="series-intro">
+    Bir günlük, birbirinden kopmuş hayatların ortak hikâyesini
+    saklayabilir mi? Geçmişin yarım kalmış hikâyeleri, kaybolan
+    anılar ve cevapsız sorular... <strong>Kırık Pusula</strong> ile
+    başlayan gizem, <strong>Ölüm Nefesi</strong> ile daha karanlık
+    bir hesaplaşmaya dönüşüyor.
+    <div class="series-quote">
+      "Bir insan, kendi geçmişinin enkazından yeniden doğabilir mi?"
+    </div>
+  </div>
+
+  <div class="books">
+
+    <!-- KIRIK PUSULA -->
+    <article class="book">
+      <img src="assets/kirik-pusula.jpg"
+           alt="Ece Bozkurt - Kırık Pusula kitap kapağı">
+
+      <div class="book-copy">
+        <div class="book-no">01 · Birinci kitap</div>
+        <h3>Kırık Pusula</h3>
+        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
+
+        <div class="book-quote">
+          "Bazı anılar silinir, bazılarıysa en derine saklanır."
         </div>
-        <div class="books">
-          <article class="book">
-            <img src="assets/kirik-pusula.jpg" alt="Kırık Pusula kitap görseli">
-            <div class="book-copy">
-              <div class="book-no">01 · Birinci kitap</div>
-              <h3>Kırık Pusula</h3>
-              <div class="series">Yırtılmış Günlüğün İçindekiler</div>
-              <p>Serinin ilk kitabı.</p>
-              <a class="buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">Satın alma sayfası ↗</a>
-            </div>
-          </article>
-          <article class="book">
-            <img src="assets/olum-nefesi.jpg" alt="Ölüm Nefesi kitap görseli">
-            <div class="book-copy">
-              <div class="book-no">02 · İkinci kitap</div>
-              <h3>Ölüm Nefesi</h3>
-              <div class="series">Yırtılmış Günlüğün İçindekiler</div>
-              <p>Serinin ikinci kitabı.</p>
-              <a class="buy" href="https://kaktussanat.com/urun/olum-nefesi/" target="_blank" rel="noopener noreferrer">Satın alma sayfası ↗</a>
-            </div>
-          </article>
+
+        <p class="book-description">
+          Genç bir doktor olan Norris Chico için her şey,
+          yeni başladığı hastanede kendisine emanet edilen
+          gizemli bir hastayla başlar. İleri evre alzheimer
+          hastası Clara Single, konuşmayı neredeyse tamamen
+          bırakmış olmasına rağmen sürekli aynı şeyden söz
+          etmektedir: Kayıp bir günlük...
+          <br><br>
+          Kimsenin nereden geldiğini bilmediği zarflar,
+          ortadan kaybolan anılar ve ardında cevapsız sorular
+          bırakan bir geçmiş... Norris'in merakı, onu yalnızca
+          bir hastanın hikâyesine değil, kendi hayatının
+          karanlıkta kalmış sayfalarına da sürükler.
+          <br><br>
+          Aile bağlarının, aşkın ve güvenin sınandığı bu
+          yolculukta artık hiçbir şey göründüğü gibi değildir.
+        </p>
+
+        <div class="book-quote">
+          "Pusulanın yönü kaybolduğunda, geçmişin izleri
+          seni nereye götürecek?"
         </div>
-        <p style="text-align:center;color:#8e887f;font-size:11px;margin-top:28px">Kitaplar şu anda Kaktüs Sanat üzerinden satışta. Yeni satış noktaları eklendikçe bu sayfa güncellenebilir.</p>
-      </section>
+
+        <a class="buy"
+           href="https://kaktussanat.com/urun/kirik-pusula/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Kırık Pusula'yı satın al ↗
+        </a>
+      </div>
+    </article>
+
+    <!-- ÖLÜM NEFESİ -->
+    <article class="book">
+      <img src="assets/olum-nefesi.jpg"
+           alt="Ece Bozkurt - Ölüm Nefesi kitap kapağı">
+
+      <div class="book-copy">
+        <div class="book-no">02 · İkinci kitap</div>
+        <h3>Ölüm Nefesi</h3>
+        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
+
+        <div class="book-quote">
+          "Bazı nefesler aniden kesilmez. Yaşananın içinde
+          ömür boyu yankılanır."
+        </div>
+
+        <p class="book-description">
+          Geçmişin sırları açığa çıktığında her şeyin sona
+          ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı
+          gerçekler, cevap olmaktan çok daha ağırdır.
+          <br><br>
+          Aegeus, hayatını değiştiren olayların ardından
+          yalnızca kaybettikleriyle değil, öğrendiği
+          gerçeklerin ağırlığıyla da mücadele etmek
+          zorundadır. Yıllarca aradığı ailesini, kimliğini
+          ve geçmişini öğrenmiştir. Ancak gerçekler ona
+          beklediği huzuru getirmek yerine, hayatının en
+          büyük hesaplaşmasını beraberinde getirir.
+          <br><br>
+          Geçmişte saklı kalanlar, bitmeyen bir intikam
+          ve hiç beklemediği yerden gelen ihanetler,
+          Aegeus'u giderek daha karanlık bir yolculuğa
+          sürükler.
+        </p>
+
+        <div class="book-quote">
+          "Peki, insan geçmişinin yükünden kurtulabilir mi?"
+        </div>
+
+        <a class="buy"
+           href="https://kaktussanat.com/urun/olum-nefesi/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Ölüm Nefesi'ni satın al ↗
+        </a>
+      </div>
+    </article>
+
+  </div>
+
+  <p style="text-align:center;color:#8e887f;font-size:12px;margin-top:35px">
+    Kitaplar şu anda Kaktüs Sanat üzerinden satışta.
+    Yeni satış noktaları eklendikçe bu sayfa güncellenecektir.
+  </p>
+</section>
 
       <section class="section" id="hakkimda">
         <div class="about">
