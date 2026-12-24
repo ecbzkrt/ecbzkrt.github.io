@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Ece Bozkurt'un kitapları: Kırık Pusula ve Ölüm Nefesi. Yırtılmış Günlüğün İçindekiler serisini keşfedin.">
+  <title>Ece Bozkurt | Yazar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#101010;--panel:#171717;--gold:#762d3b;--cream:#eee8dd;--muted:#aaa39a;--line:rgba(118,45,59,.38);--rose:#9b3d50;--rose-light:#bd6575;--leaf:#465044}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-family:"Cormorant Garamond",serif;font-size:27px;letter-spacing:.16em}
+    .brand span{color:var(--gold)}
+    nav{display:flex;gap:30px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#d4cec5}
+    nav a:hover,.text-link:hover{color:var(--gold)}
+    .hero{min-height:660px;display:grid;grid-template-columns:1fr 1.05fr;gap:45px;align-items:center;padding:70px 0 82px}
+    .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+    h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.02}
+    h1{font-size:clamp(58px,7vw,91px);margin:20px 0 22px;letter-spacing:-.025em}
+    h1 em{font-weight:400;color:var(--gold)}
+    .intro{max-width:470px;color:#c0b9af;font-size:15px;line-height:1.9}
+    .cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:14px 21px;border:1px solid var(--gold);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
+    .cta:hover{background:var(--gold);color:#fff}
+    .hero-art{position:relative}
+    .hero-art:before{content:"";position:absolute;inset:9% 4% 4% 12%;border:1px solid var(--line);transform:rotate(3deg)}
+    .hero-art img{position:relative;display:block;width:100%;max-height:570px;object-fit:cover;object-position:center;border:1px solid rgba(255,255,255,.08);box-shadow:0 25px 75px #0009}
+    .section{padding:90px 0;border-top:1px solid var(--line)}
+    .section-head{text-align:center;margin-bottom:48px}
+    .section-head h2{font-size:clamp(42px,5vw,60px);margin:12px 0}
+    .section-head p{color:var(--muted);font-size:13px}
+    .books{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .book{background:linear-gradient(145deg,#1c1b19,#131313);border:1px solid var(--line);padding:22px;display:grid;grid-template-columns:minmax(130px,.82fr) 1fr;gap:25px;align-items:center}
+  .book img{
+  width:100%;
+  height:320px;
+  object-fit:contain;
+  object-position:center;
+  background:#0d0d0d;
+  box-shadow:0 12px 30px #0008;
+}
+    .book-no{font-size:10px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+    .book h3{font-size:38px;margin:9px 0 3px}
+    .series{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:18px}
+    .book p{font-size:12px;color:var(--muted);margin:16px 0 20px}
+    .buy{display:inline-block;padding:12px 15px;background:var(--gold);color:#171411;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+    .buy:hover{background:#914052;color:#fff}
+    .about{max-width:760px;margin:auto;text-align:center}
+    .about h2{font-size:clamp(42px,5vw,58px);margin:12px 0 20px}
+    .about p{color:#bdb6ac;font-size:14px;line-height:2}
+    .note{margin-top:25px;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:#8e887f;font-size:11px;letter-spacing:.08em}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 30px,560px)} header{height:auto;padding:20px 0;align-items:flex-start;gap:15px;flex-direction:column}
+      nav{gap:18px;flex-wrap:wrap;font-size:10px}.hero{grid-template-columns:1fr;gap:35px;padding:58px 0}
+      .hero-art{max-width:510px;margin:auto}.hero-art img{max-height:470px}
+      .section{padding:65px 0}.books{grid-template-columns:1fr}.book{grid-template-columns:minmax(115px,.8fr) 1fr;gap:18px;padding:16px}
+      .book img{height:275px}.book h3{font-size:33px}
+    }
+    @media(max-width:390px){.book{grid-template-columns:1fr}.book img{height:350px;object-fit:contain;background:#0d0d0d}.book-copy{text-align:center}}
+    
+/* Kitap tanıtımları */
+.book-description {
+  color: #c0b9af;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 18px 0;
+}
+
+.book-quote {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 20px 0;
+  padding-left: 14px;
+  border-left: 1px solid var(--gold);
+}
+
+.book .buy {
+  margin-top: 5px;
+}
+
+.series-intro {
+  max-width: 790px;
+  margin: 0 auto 48px;
+  text-align: center;
+  color: #bdb6ac;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.series-intro strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.series-quote {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-style: italic;
+  text-align: center;
+  margin: 45px auto 0;
+  max-width: 750px;
+}
+
+.book h3 {
+  line-height: 1.1;
+}
+
+@media(max-width:760px) {
+  .book-description {
+    font-size: 13px;
+  }
+  .book-quote {
+    font-size: 19px;
+  }
+  .series-intro {
+    font-size: 13px;
+    margin-bottom: 30px;
+  }
+}
+  </style>
+</head>
+<body>
+  <svg class="floral floral-left" viewBox="0 0 140 900" aria-hidden="true">
+    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
+    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
+    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
+    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
+    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
+    <g class="flower" transform="translate(65 510) scale(1)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(92 170) scale(0.78)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(30 820) scale(0.58)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    </svg>
+  <svg class="floral floral-right" viewBox="0 0 140 900" aria-hidden="true">
+    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
+    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
+    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
+    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
+    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
+    <g class="flower" transform="translate(65 510) scale(1)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(92 170) scale(0.78)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(30 820) scale(0.58)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    </svg>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">ECE <span>BOZKURT</span></a>
+      <nav aria-label="Ana menü">
+        <a href="#kitaplar">Kitaplar</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Yazar · Yırtılmış Günlüğün İçindekiler</div>
+          <h1>Her hikâyenin<br><em>bir izi</em> kalır.</h1>
+          <p class="intro">Kelimelerin, sırların ve karakterlerin izinde bir yolculuk. Ece Bozkurt'un kitaplarını keşfedin; Yırtılmış Günlüğün İçindekiler serisinin dünyasına adım atın.</p>
+          <a class="cta" href="#kitaplar">Kitapları keşfet <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/kitaplar-birlikte.jpg" alt="Ece Bozkurt'un Kırık Pusula ve Ölüm Nefesi kitapları">
+        </div>
+      </section>
+
+      
+<section class="section" id="kitaplar">
+  <div class="section-head">
+    <div class="eyebrow">Yırtılmış Günlüğün İçindekiler</div>
+    <h2>Kitaplar</h2>
+    <p>Her sayfada başka bir sır, her hikâyede unutulmaz bir iz.</p>
+  </div>
+
+  <div class="series-intro">
+    Bir günlük, birbirinden kopmuş hayatların ortak hikâyesini
+    saklayabilir mi? Geçmişin yarım kalmış hikâyeleri, kaybolan
+    anılar ve cevapsız sorular... <strong>Kırık Pusula</strong> ile
+    başlayan gizem, <strong>Ölüm Nefesi</strong> ile daha karanlık
+    bir hesaplaşmaya dönüşüyor.
+    <div class="series-quote">
+      "Bir insan, kendi geçmişinin enkazından yeniden doğabilir mi?"
+    </div>
+  </div>
+
+  <div class="books">
+
+    <!-- KIRIK PUSULA -->
+    <article class="book">
+      <img src="assets/kirik-pusula.jpg"
+           alt="Ece Bozkurt - Kırık Pusula kitap kapağı">
+
+      <div class="book-copy">
+        <div class="book-no">01 · Birinci kitap</div>
+        <h3>Kırık Pusula</h3>
+        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
+
+        <div class="book-quote">
+          "Bazı anılar silinir, bazılarıysa en derine saklanır."
+        </div>
+
+        <p class="book-description">
+          Genç bir doktor olan Norris Chico için her şey,
+          yeni başladığı hastanede kendisine emanet edilen
+          gizemli bir hastayla başlar. İleri evre Alzheimer
+          hastası Clara Single, konuşmayı neredeyse tamamen
+          bırakmış olmasına rağmen sürekli aynı şeyden söz
+          etmektedir: Kayıp bir günlük...
+          <br><br>
+          Kimsenin nereden geldiğini bilmediği zarflar,
+          ortadan kaybolan anılar ve ardında cevapsız sorular
+          bırakan bir geçmiş... Norris'in merakı, onu yalnızca
+          bir hastanın hikâyesine değil, kendi hayatının
+          karanlıkta kalmış sayfalarına da sürükler.
+          <br><br>
+          Aile bağlarının, aşkın ve güvenin sınandığı bu
+          yolculukta artık hiçbir şey göründüğü gibi değildir.
+        </p>
+
+        <div class="book-quote">
+          "Pusulanın yönü kaybolduğunda, geçmişin izleri
+          seni nereye götürecek?"
+        </div>
+
+        <a class="buy"
+           href="https://kaktussanat.com/urun/kirik-pusula/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Kırık Pusula'yı satın al ↗
+        </a>
+      </div>
+    </article>
+
+    <!-- ÖLÜM NEFESİ -->
+    <article class="book">
+      <img src="assets/olum-nefesi.jpg"
+           alt="Ece Bozkurt - Ölüm Nefesi kitap kapağı">
+
+      <div class="book-copy">
+        <div class="book-no">02 · İkinci kitap</div>
+        <h3>Ölüm Nefesi</h3>
+        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
+
+        <div class="book-quote">
+          "Bazı nefesler aniden kesilmez. Yaşananın içinde
+          ömür boyu yankılanır."
+        </div>
+
+        <p class="book-description">
+          Geçmişin sırları açığa çıktığında her şeyin sona
+          ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı
+          gerçekler, cevap olmaktan çok daha ağırdır.
+          <br><br>
+          Aegeus, hayatını değiştiren olayların ardından
+          yalnızca kaybettikleriyle değil, öğrendiği
+          gerçeklerin ağırlığıyla da mücadele etmek
+          zorundadır. Yıllarca aradığı ailesini, kimliğini
+          ve geçmişini öğrenmiştir. Ancak gerçekler ona
+          beklediği huzuru getirmek yerine, hayatının en
+          büyük hesaplaşmasını beraberinde getirir.
+          <br><br>
+          Geçmişte saklı kalanlar, bitmeyen bir intikam
+          ve hiç beklemediği yerden gelen ihanetler,
+          Aegeus'u giderek daha karanlık bir yolculuğa
+          sürükler.
+        </p>
+
+        <div class="book-quote">
+          "Peki, insan geçmişinin yükünden kurtulabilir mi?"
+        </div>
+
+        <a class="buy"
+           href="https://kaktussanat.com/urun/olum-nefesi/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Ölüm Nefesi'ni satın al ↗
+        </a>
+      </div>
+    </article>
+
+  </div>
+
+  <p style="text-align:center;color:#8e887f;font-size:12px;margin-top:35px">
+    Kitaplar şu anda Kaktüs Sanat üzerinden satışta.
+    Yeni satış noktaları eklendikçe bu sayfa güncellenecektir.
+  </p>
+</section>
+
+      <section class="section" id="hakkimda">
+        <div class="about">
+          <div class="eyebrow">Yazar hakkında</div>
+          <h2>Ece Bozkurt</h2>
+          <p>Ece Bozkurt, yazarlık yolculuğuna henüz 13 yaşındayken Wattpad platformunda başladı. Kendi iç dünyasının kendisine sığmadığı, kelimelere ve hikâyelere sığınma ihtiyacı duyduğu bir dönemde yazmaya yöneldi. Hayatının zor zamanlarında kaleme aldığı ilk satırlar, zamanla romanlara dönüşürken yazmak onun için kendini keşfetmenin ve iyileştirmenin bir yolu hâline geldi.</p><p>Lise yıllarında başlayan bu yolculuk, zamanla kendi karakterlerini, dünyalarını ve hikâyelerini kurduğu bir yazarlık serüvenine dönüştü. Bugün yazmak, Bozkurt için hâlâ bir iyileşme alanı olmasının yanı sıra kendini ifade etmenin, dünyayı anlamlandırmanın ve kurduğu hikâyeler aracılığıyla başkalarının dünyasına dokunmanın bir yolu.</p><p><em>Yırtılmış Günlüğün İçindekiler</em> serisinin <strong>Kırık Pusula</strong> ve <strong>Ölüm Nefesi</strong> adlı kitaplarıyla okurlarıyla buluşan yazar, kelimelerin taşıdığı gücü ve hikâyelerin insanlarda bırakabileceği izleri keşfetmeye devam ediyor.</p>
+          <div class="note">“Kendi iç dünyam kendime sığmadığında yazmaya başladım.”</div>
+        </div>
+      </section>
+
+      <section class="section" id="iletisim">
+        <div class="about">
+          <div class="eyebrow">Bağlantıda kalalım</div>
+          <h2>Okurlarıma</h2>
+          <p>Yeni kitaplar, duyurular ve paylaşımlar için Instagram hesabımı takip edebilirsiniz.</p>
+          <!-- Instagram profil bağlantısı: @ec_bzkrt -->
+          <a class="cta" href="https://www.instagram.com/ec_bzkrt/" target="_blank" rel="noopener noreferrer">@ec_bzkrt · Instagram ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="foot">
+        <span>© <span id="year">2026</span> ECE BOZKURT</span>
+        <span>Yırtılmış Günlüğün İçindekiler · I — II</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
