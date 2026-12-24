@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#101010;--panel:#171717;--gold:#c7a979;--cream:#eee8dd;--muted:#aaa39a;--line:rgba(199,169,121,.24)}
+    :root{--bg:#101010;--panel:#171717;--gold:#762d3b;--cream:#eee8dd;--muted:#aaa39a;--line:rgba(118,45,59,.38);--rose:#9b3d50;--rose-light:#bd6575;--leaf:#465044}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.65}
     a{color:inherit;text-decoration:none}
@@ -27,7 +27,7 @@
     h1 em{font-weight:400;color:var(--gold)}
     .intro{max-width:470px;color:#c0b9af;font-size:15px;line-height:1.9}
     .cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:14px 21px;border:1px solid var(--gold);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
-    .cta:hover{background:var(--gold);color:#111}
+    .cta:hover{background:var(--gold);color:#fff}
     .hero-art{position:relative}
     .hero-art:before{content:"";position:absolute;inset:9% 4% 4% 12%;border:1px solid var(--line);transform:rotate(3deg)}
     .hero-art img{position:relative;display:block;width:100%;max-height:570px;object-fit:cover;object-position:center;border:1px solid rgba(255,255,255,.08);box-shadow:0 25px 75px #0009}
@@ -50,7 +50,7 @@
     .series{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:18px}
     .book p{font-size:12px;color:var(--muted);margin:16px 0 20px}
     .buy{display:inline-block;padding:12px 15px;background:var(--gold);color:#171411;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-    .buy:hover{background:#e0c69e}
+    .buy:hover{background:#914052;color:#fff}
     .about{max-width:760px;margin:auto;text-align:center}
     .about h2{font-size:clamp(42px,5vw,58px);margin:12px 0 20px}
     .about p{color:#bdb6ac;font-size:14px;line-height:2}
@@ -129,9 +129,108 @@
     margin-bottom: 30px;
   }
 }
-  </style>
+  <
+    /* Kenarlardaki bordo gül dalları */
+    body{position:relative;overflow-x:hidden}
+    .wrap{position:relative;z-index:1}
+    .floral{
+      position:fixed;top:0;bottom:0;
+      width:clamp(58px,9vw,118px);height:100vh;
+      z-index:0;pointer-events:none;overflow:visible;opacity:.88;
+    }
+    .floral-left{left:0}
+    .floral-right{right:0;transform:scaleX(-1)}
+    .floral .stem{fill:none;stroke:#52604a;stroke-width:3;stroke-linecap:round;opacity:.9}
+    .floral .leaf{
+      fill:#465044;stroke:#68735a;stroke-width:1;
+      transform-box:fill-box;transform-origin:center;
+      animation:leaf-sway 5s ease-in-out infinite alternate;
+    }
+    .floral .flower{
+      opacity:0;transform-box:fill-box;transform-origin:center;
+      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards;
+    }
+    .floral .flower:nth-of-type(2){animation-delay:.45s}
+    .floral .flower:nth-of-type(3){animation-delay:.9s}
+    .floral .petal{fill:#762d3b;stroke:#a64e60;stroke-width:1.2}
+    .floral .petal.light{fill:#9b3d50;stroke:#c06a7a}
+    .floral .center{fill:#d0a66b}
+    @keyframes rose-bloom{
+      0%{opacity:0;scale:.12}
+      65%{opacity:1;scale:1.12}
+      100%{opacity:.96;scale:1}
+    }
+    @keyframes leaf-sway{from{rotate:-3deg}to{rotate:3deg}}
+    @media(max-width:760px){.floral{width:42px;opacity:.42}}
+    @media(prefers-reduced-motion:reduce){
+      .floral .flower,.floral .leaf{animation:none;opacity:1}
+    }
+
+/style>
 </head>
 <body>
+  <svg class="floral floral-left" viewBox="0 0 140 900" aria-hidden="true">
+    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
+    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
+    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
+    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
+    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
+    <g class="flower" transform="translate(65 510) scale(1)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(92 170) scale(0.78)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(30 820) scale(0.58)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    </svg>
+  <svg class="floral floral-right" viewBox="0 0 140 900" aria-hidden="true">
+    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
+    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
+    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
+    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
+    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
+    <g class="flower" transform="translate(65 510) scale(1)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(92 170) scale(0.78)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(30 820) scale(0.58)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    </svg>
   <div class="wrap">
     <header>
       <a class="brand" href="#top">ECE <span>BOZKURT</span></a>
@@ -193,7 +292,7 @@
         <p class="book-description">
           Genç bir doktor olan Norris Chico için her şey,
           yeni başladığı hastanede kendisine emanet edilen
-          gizemli bir hastayla başlar. İleri evre alzheimer
+          gizemli bir hastayla başlar. İleri evre Alzheimer
           hastası Clara Single, konuşmayı neredeyse tamamen
           bırakmış olmasına rağmen sürekli aynı şeyden söz
           etmektedir: Kayıp bir günlük...
