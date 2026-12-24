@@ -129,31 +129,32 @@
     margin-bottom: 30px;
   }
 }
-  <
-    /* Kenarlardaki bordo gül dalları */
+  
+    /* Bordo gül dalları */
     body{position:relative;overflow-x:hidden}
     .wrap{position:relative;z-index:1}
     .floral{
-      position:fixed;top:0;bottom:0;
-      width:clamp(58px,9vw,118px);height:100vh;
-      z-index:0;pointer-events:none;overflow:visible;opacity:.88;
+      position:fixed;top:0;bottom:0;width:clamp(76px,10vw,142px);
+      height:100vh;z-index:0;pointer-events:none;overflow:visible;opacity:1
     }
     .floral-left{left:0}
     .floral-right{right:0;transform:scaleX(-1)}
-    .floral .stem{fill:none;stroke:#52604a;stroke-width:3;stroke-linecap:round;opacity:.9}
+    .floral .stem{fill:none;stroke:#68765a;stroke-width:4;stroke-linecap:round}
     .floral .leaf{
-      fill:#465044;stroke:#68735a;stroke-width:1;
+      fill:#526149;stroke:#84906c;stroke-width:1.4;
       transform-box:fill-box;transform-origin:center;
-      animation:leaf-sway 5s ease-in-out infinite alternate;
+      animation:leaf-sway 5s ease-in-out infinite alternate
     }
     .floral .flower{
       opacity:0;transform-box:fill-box;transform-origin:center;
-      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards;
+      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards
     }
     .floral .flower:nth-of-type(2){animation-delay:.45s}
     .floral .flower:nth-of-type(3){animation-delay:.9s}
-    .floral .petal{fill:#762d3b;stroke:#a64e60;stroke-width:1.2}
-    .floral .petal.light{fill:#9b3d50;stroke:#c06a7a}
+    .floral .flower:nth-of-type(4){animation-delay:1.25s}
+    .floral .flower:nth-of-type(5){animation-delay:1.6s}
+    .floral .petal{fill:#762d3b;stroke:#b65b70;stroke-width:1.5}
+    .floral .petal.light{fill:#a94a60;stroke:#d17b8c}
     .floral .center{fill:#d0a66b}
     @keyframes rose-bloom{
       0%{opacity:0;scale:.12}
@@ -161,12 +162,12 @@
       100%{opacity:.96;scale:1}
     }
     @keyframes leaf-sway{from{rotate:-3deg}to{rotate:3deg}}
-    @media(max-width:760px){.floral{width:42px;opacity:.42}}
+    @media(max-width:760px){.floral{width:52px;opacity:.58}}
     @media(prefers-reduced-motion:reduce){
       .floral .flower,.floral .leaf{animation:none;opacity:1}
     }
 
-/style>
+  </style>
 </head>
 <body>
   <svg class="floral floral-left" viewBox="0 0 140 900" aria-hidden="true">
@@ -175,7 +176,7 @@
     <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
     <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
     <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
-    <g class="flower" transform="translate(65 510) scale(1)">
+    <g class="flower" transform="translate(65 510) scale(1.28)">
       <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
       <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
       <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
@@ -183,7 +184,7 @@
       <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
       <circle class="center" r="7"/>
     </g>
-    <g class="flower" transform="translate(92 170) scale(0.78)">
+    <g class="flower" transform="translate(92 170) scale(1.02)">
       <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
       <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
       <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
@@ -191,7 +192,23 @@
       <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
       <circle class="center" r="7"/>
     </g>
-    <g class="flower" transform="translate(30 820) scale(0.58)">
+    <g class="flower" transform="translate(30 820) scale(0.82)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(48 360) scale(0.92)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(78 690) scale(0.88)">
       <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
       <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
       <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
@@ -206,7 +223,7 @@
     <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
     <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
     <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
-    <g class="flower" transform="translate(65 510) scale(1)">
+    <g class="flower" transform="translate(65 510) scale(1.28)">
       <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
       <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
       <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
@@ -214,7 +231,7 @@
       <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
       <circle class="center" r="7"/>
     </g>
-    <g class="flower" transform="translate(92 170) scale(0.78)">
+    <g class="flower" transform="translate(92 170) scale(1.02)">
       <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
       <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
       <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
@@ -222,7 +239,23 @@
       <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
       <circle class="center" r="7"/>
     </g>
-    <g class="flower" transform="translate(30 820) scale(0.58)">
+    <g class="flower" transform="translate(30 820) scale(0.82)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(48 360) scale(0.92)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(78 690) scale(0.88)">
       <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
       <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
       <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
