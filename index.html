@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="tr">
 <head>
+  <!-- Karakter portreleri güncellendi; ana sayfa ve kitap bölümleri özgün tasarımında korunmuştur. -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101010">
@@ -129,25 +130,26 @@
     margin-bottom: 30px;
   }
 }
-  
-    /* Bordo gül dalları */
+  <
+    /* Kenarlardaki bordo gül dalları */
     body{position:relative;overflow-x:hidden}
     .wrap{position:relative;z-index:1}
     .floral{
-      position:fixed;top:0;bottom:0;width:clamp(58px,8vw,112px);
-      height:100vh;z-index:0;pointer-events:none;overflow:visible;opacity:.88
+      position:fixed;top:0;bottom:0;
+      width:clamp(58px,9vw,118px);height:100vh;
+      z-index:0;pointer-events:none;overflow:visible;opacity:.88;
     }
     .floral-left{left:0}
     .floral-right{right:0;transform:scaleX(-1)}
-    .floral .stem{fill:none;stroke:#52604a;stroke-width:3;stroke-linecap:round}
+    .floral .stem{fill:none;stroke:#52604a;stroke-width:3;stroke-linecap:round;opacity:.9}
     .floral .leaf{
       fill:#465044;stroke:#68735a;stroke-width:1;
       transform-box:fill-box;transform-origin:center;
-      animation:leaf-sway 5s ease-in-out infinite alternate
+      animation:leaf-sway 5s ease-in-out infinite alternate;
     }
     .floral .flower{
       opacity:0;transform-box:fill-box;transform-origin:center;
-      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards
+      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards;
     }
     .floral .flower:nth-of-type(2){animation-delay:.45s}
     .floral .flower:nth-of-type(3){animation-delay:.9s}
@@ -160,10 +162,11 @@
       100%{opacity:.96;scale:1}
     }
     @keyframes leaf-sway{from{rotate:-3deg}to{rotate:3deg}}
-    @media(max-width:760px){.floral{width:38px;opacity:.38}}
+    @media(max-width:760px){.floral{width:42px;opacity:.42}}
     @media(prefers-reduced-motion:reduce){
       .floral .flower,.floral .leaf{animation:none;opacity:1}
     }
+
 
 
     /* Karakter arşivi */
@@ -180,9 +183,7 @@
     .character-quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;line-height:1.35;font-style:italic;color:#d7b783;margin:15px 0 0}
     .character-quote cite{display:block;font-family:Manrope,Arial,sans-serif;font-size:9px;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#9c8b78;margin-top:7px}
     @media(max-width:980px){.characters{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
-    @media(max-width:520px){.characters{grid-template-columns:1fr;gap:18px}.character-card{display:grid;grid-template-columns:42% 1fr;min-height:0}.character-card img{height:100%;min-height:230px;aspect-ratio:auto}.character-copy{padding:15px 13px;justify-content:center}.character-name{font-size:23px}.character-books{font-size:9px}.character-description{font-size:11px;line-height:1.65}.character-quote{font-size:16px;margin-top:10px}}
-
-  </style>
+    @media(max-width:520px){.characters{grid-template-columns:1fr;gap:18px}.character-card{display:grid;grid-template-columns:42% 1fr;min-height:0}.character-card img{height:100%;min-height:250px;aspect-ratio:auto}.character-copy{padding:15px 13px;justify-content:center}.character-name{font-size:23px}.character-books{font-size:9px}.character-description{font-size:11px;line-height:1.65}.character-quote{font-size:16px;margin-top:10px}}</style>
 </head>
 <body>
   <svg class="floral floral-left" viewBox="0 0 140 900" aria-hidden="true">
@@ -393,7 +394,6 @@
   </p>
 </section>
 
-
       <section class="section" id="karakterler">
         <div class="section-head">
           <div class="eyebrow">Yırtılmış Günlüğün İçindekiler</div>
@@ -413,7 +413,7 @@
           <article class="character-card">
             <img src="assets/aiden.webp" alt="Aiden karakter portresi" loading="lazy">
             <div class="character-copy">
-              <h3 class="character-name">Aiden</h3>
+              <h3 class="character-name">Aiden Ryhs James</h3>
               <div class="character-books">Kırık Pusula · Ölüm Nefesi</div>
               <p class="character-description">Norris'in en yakın dostu. Her gizemin ve her yolculuğun içinde, kendi geçmişinin sessiz yükünü de taşıyor.</p>
               <blockquote class="character-quote">“Hayatın acımasız ve adil olmadığını küçüklüğümüzde öğrendik ve bırakalım böyle kalsın.”<cite>Aiden</cite></blockquote>
@@ -446,7 +446,7 @@
           <article class="character-card">
             <img src="assets/clara-eliza.webp" alt="Clara Single ve Eliza Tolys karakter portresi" loading="lazy">
             <div class="character-copy">
-              <h3 class="character-name">Clara / Eliza</h3>
+              <h3 class="character-name">Clara Single</h3><div class="character-alias">Eliza Hobber</div>
               <div class="character-books">Kırık Pusula</div>
               <p class="character-description">Geçmişinde Eliza, bugününde Clara. Bir günlükte saklı kalan hayatı, yıllar sonra yeniden anlatılmayı bekler.</p>
               <blockquote class="character-quote">“Ve her zaman Eliza Tolys olarak kalacağım.”<cite>Eliza'nın Günlüğü</cite></blockquote>
@@ -463,6 +463,7 @@
           </article>
         </div>
       </section>
+
 
       <section class="section" id="hakkimda">
         <div class="about">
