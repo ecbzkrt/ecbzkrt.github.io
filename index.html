@@ -10,24 +10,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#101010;--panel:#171717;--gold:#762d3b;--cream:#eee8dd;--muted:#aaa39a;--line:rgba(118,45,59,.38);--rose:#9b3d50;--rose-light:#bd6575;--leaf:#465044}
+    :root{--bg:#09090c;--panel:#121217;--gold:#b8bec9;--cream:#e8e9ed;--muted:#a1a4ad;--line:rgba(174,181,194,.22);--burgundy:#762d3b;--burgundy-light:#a34a5d;--silver:#c5cbd5}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.65}
     a{color:inherit;text-decoration:none}
     .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
     header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
     .brand{font-family:"Cormorant Garamond",serif;font-size:27px;letter-spacing:.16em}
-    .brand span{color:var(--gold)}
+    .brand span{color:var(--silver)}
     nav{display:flex;gap:30px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#d4cec5}
-    nav a:hover,.text-link:hover{color:var(--gold)}
+    nav a:hover,.text-link:hover{color:var(--silver)}
     .hero{min-height:660px;display:grid;grid-template-columns:1fr 1.05fr;gap:45px;align-items:center;padding:70px 0 82px}
-    .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+    .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--silver)}
     h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.02}
     h1{font-size:clamp(58px,7vw,91px);margin:20px 0 22px;letter-spacing:-.025em}
-    h1 em{font-weight:400;color:var(--gold)}
+    h1 em{font-weight:400;color:var(--silver)}
     .intro{max-width:470px;color:#c0b9af;font-size:15px;line-height:1.9}
-    .cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:14px 21px;border:1px solid var(--gold);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
-    .cta:hover{background:var(--gold);color:#fff}
+    .cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:14px 21px;border:1px solid var(--burgundy);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
+    .cta:hover{background:var(--burgundy);color:#fff}
     .hero-art{position:relative}
     .hero-art:before{content:"";position:absolute;inset:9% 4% 4% 12%;border:1px solid var(--line);transform:rotate(3deg)}
     .hero-art img{position:relative;display:block;width:100%;max-height:570px;object-fit:cover;object-position:center;border:1px solid rgba(255,255,255,.08);box-shadow:0 25px 75px #0009}
@@ -45,16 +45,16 @@
   background:#0d0d0d;
   box-shadow:0 12px 30px #0008;
 }
-    .book-no{font-size:10px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+    .book-no{font-size:10px;letter-spacing:.22em;color:var(--silver);text-transform:uppercase}
     .book h3{font-size:38px;margin:9px 0 3px}
-    .series{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:18px}
+    .series{font-family:"Cormorant Garamond",serif;color:var(--silver);font-size:18px}
     .book p{font-size:12px;color:var(--muted);margin:16px 0 20px}
-    .buy{display:inline-block;padding:12px 15px;background:var(--gold);color:#171411;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-    .buy:hover{background:#914052;color:#fff}
+    .buy{display:inline-block;padding:12px 15px;background:var(--burgundy);color:#fff;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+    .buy:hover{background:#a34a5d;color:#fff}
     .about{max-width:760px;margin:auto;text-align:center}
     .about h2{font-size:clamp(42px,5vw,58px);margin:12px 0 20px}
     .about p{color:#bdb6ac;font-size:14px;line-height:2}
-    .note{margin-top:25px;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
+    .note{margin-top:25px;color:var(--silver);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
     footer{border-top:1px solid var(--line);padding:30px 0;color:#8e887f;font-size:11px;letter-spacing:.08em}
     .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     @media(max-width:760px){
@@ -129,142 +129,60 @@
     margin-bottom: 30px;
   }
 }
-  
-    /* Bordo gül dalları */
-    body{position:relative;overflow-x:hidden}
-    .wrap{position:relative;z-index:1}
-    .floral{
-      position:fixed;top:0;bottom:0;width:clamp(76px,10vw,142px);
-      height:100vh;z-index:0;pointer-events:none;overflow:visible;opacity:1
+
+    /* BLACK / BURGUNDY / SILVER — animated book collection */
+    body{background:radial-gradient(ellipse at 50% 38%,#171017 0%,#09090c 58%);}
+    .brand span{color:var(--silver)}
+    nav a:hover,.text-link:hover{color:var(--burgundy-light)}
+    .eyebrow{color:#aeb5c0}
+    h1 em{color:#aeb5c0}
+    .cta{border-color:#8a394b;transition:background .35s,border-color .35s,transform .35s}
+    .cta:hover{background:#762d3b;border-color:#a34a5d;transform:translateY(-2px)}
+    .section{border-top-color:rgba(174,181,194,.18)}
+    .section-head h2{color:#e1e4ea}
+    .series-intro strong,.series-quote{color:#b9c0cb}
+    .book-quote{color:#c3c9d2;border-left-color:#762d3b}
+    .book-no,.series{color:#b8bec9}
+    .buy{background:#762d3b;color:#fff;border:1px solid #a34a5d;transition:.3s}
+    .buy:hover{background:#a34a5d;color:#fff;transform:translateY(-2px)}
+    .book-collection{position:relative;max-width:1040px;margin:0 auto;padding:22px 0 10px}
+    .collection-stage{position:relative;min-height:590px;display:grid;grid-template-columns:minmax(260px,.9fr) minmax(320px,1.1fr);align-items:center;gap:clamp(28px,6vw,78px);padding:clamp(22px,5vw,58px);overflow:hidden;border:1px solid rgba(174,181,194,.22);background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(118,45,59,.09) 52%,rgba(0,0,0,.2));box-shadow:0 28px 90px #0009;}
+    .collection-stage:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(118,45,59,.24),transparent 68%);left:12%;top:10%;pointer-events:none}
+    .collection-stage:after{content:"";position:absolute;inset:12px;border:1px solid rgba(197,203,213,.08);pointer-events:none}
+    .collection-cover-wrap{position:relative;z-index:1;display:flex;justify-content:center;perspective:1200px;}
+    .collection-cover{width:min(100%,330px);height:470px;object-fit:contain;filter:drop-shadow(0 28px 28px #000b);transform:rotateY(-8deg) rotateZ(-1deg);transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s;}
+    .collection-stage.is-changing .collection-cover{transform:translateY(16px) rotateY(13deg) rotateZ(2deg) scale(.94);filter:blur(3px) drop-shadow(0 28px 28px #000b);}
+    .collection-copy{position:relative;z-index:1;animation:copy-in .7s both}
+    @keyframes copy-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    .collection-kicker{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#aeb5c0}
+    .collection-title{font-size:clamp(42px,5vw,64px);color:#eef0f4;margin:14px 0 4px;line-height:.98}
+    .collection-series{font-family:"Cormorant Garamond",serif;color:#aeb5c0;font-size:20px}
+    .collection-quote{border-left:1px solid #8e4052;padding-left:17px;margin:26px 0;color:#c4c9d1;font:italic 23px/1.35 "Cormorant Garamond",serif}
+    .collection-description{font-size:13px;line-height:1.9;color:#b4b6bf;max-width:490px}
+    .collection-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:30px;flex-wrap:wrap}
+    .collection-controls{display:flex;align-items:center;gap:10px}
+    .collection-arrow{width:43px;height:43px;border:1px solid rgba(197,203,213,.45);border-radius:50%;background:transparent;color:#e5e8ed;font-size:20px;cursor:pointer;transition:.25s}
+    .collection-arrow:hover{background:#762d3b;border-color:#a34a5d;transform:scale(1.06)}
+    .collection-count{font-size:11px;letter-spacing:.18em;color:#aeb5c0;min-width:54px;text-align:center}
+    .collection-dots{display:flex;gap:8px;margin-top:25px;justify-content:center}
+    .collection-dot{width:26px;height:3px;border:0;background:#45454d;padding:0;cursor:pointer;transition:.3s}
+    .collection-dot[aria-current="true"]{width:52px;background:#a34a5d}
+    .collection-hint{text-align:center;color:#858994;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:18px}
+    @media(max-width:760px){
+      .collection-stage{grid-template-columns:1fr;gap:26px;min-height:0;padding:28px 20px 30px}
+      .collection-cover{height:360px;width:min(75vw,270px);transform:none}
+      .collection-stage.is-changing .collection-cover{transform:translateY(10px) scale(.96)}
+      .collection-copy{text-align:center}
+      .collection-quote{text-align:left;font-size:21px;margin:20px 0}
+      .collection-description{margin-inline:auto}
+      .collection-bottom{justify-content:center}
     }
-    .floral-left{left:0}
-    .floral-right{right:0;transform:scaleX(-1)}
-    .floral .stem{fill:none;stroke:#68765a;stroke-width:4;stroke-linecap:round}
-    .floral .leaf{
-      fill:#526149;stroke:#84906c;stroke-width:1.4;
-      transform-box:fill-box;transform-origin:center;
-      animation:leaf-sway 5s ease-in-out infinite alternate
-    }
-    .floral .flower{
-      opacity:0;transform-box:fill-box;transform-origin:center;
-      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards
-    }
-    .floral .flower:nth-of-type(2){animation-delay:.45s}
-    .floral .flower:nth-of-type(3){animation-delay:.9s}
-    .floral .flower:nth-of-type(4){animation-delay:1.25s}
-    .floral .flower:nth-of-type(5){animation-delay:1.6s}
-    .floral .petal{fill:#762d3b;stroke:#b65b70;stroke-width:1.5}
-    .floral .petal.light{fill:#a94a60;stroke:#d17b8c}
-    .floral .center{fill:#d0a66b}
-    @keyframes rose-bloom{
-      0%{opacity:0;scale:.12}
-      65%{opacity:1;scale:1.12}
-      100%{opacity:.96;scale:1}
-    }
-    @keyframes leaf-sway{from{rotate:-3deg}to{rotate:3deg}}
-    @media(max-width:760px){.floral{width:52px;opacity:.58}}
-    @media(prefers-reduced-motion:reduce){
-      .floral .flower,.floral .leaf{animation:none;opacity:1}
-    }
+    @media(prefers-reduced-motion:reduce){.collection-cover,.collection-copy,.collection-arrow{transition:none;animation:none}}
 
   </style>
 </head>
 <body>
-  <svg class="floral floral-left" viewBox="0 0 140 900" aria-hidden="true">
-    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
-    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
-    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
-    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
-    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
-    <g class="flower" transform="translate(65 510) scale(1.28)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(92 170) scale(1.02)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(30 820) scale(0.82)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(48 360) scale(0.92)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(78 690) scale(0.88)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    </svg>
-  <svg class="floral floral-right" viewBox="0 0 140 900" aria-hidden="true">
-    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
-    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
-    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
-    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
-    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
-    <g class="flower" transform="translate(65 510) scale(1.28)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(92 170) scale(1.02)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(30 820) scale(0.82)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(48 360) scale(0.92)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    <g class="flower" transform="translate(78 690) scale(0.88)">
-      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
-      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
-      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
-      <circle class="center" r="7"/>
-    </g>
-    </svg>
-  <div class="wrap">
+<div class="wrap">
     <header>
       <a class="brand" href="#top">ECE <span>BOZKURT</span></a>
       <nav aria-label="Ana menü">
@@ -306,102 +224,72 @@
     </div>
   </div>
 
-  <div class="books">
-
-    <!-- KIRIK PUSULA -->
-    <article class="book">
-      <img src="assets/kirik-pusula.jpg"
-           alt="Ece Bozkurt - Kırık Pusula kitap kapağı">
-
-      <div class="book-copy">
-        <div class="book-no">01 · Birinci kitap</div>
-        <h3>Kırık Pusula</h3>
-        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
-
-        <div class="book-quote">
-          "Bazı anılar silinir, bazılarıysa en derine saklanır."
-        </div>
-
-        <p class="book-description">
-          Genç bir doktor olan Norris Chico için her şey,
-          yeni başladığı hastanede kendisine emanet edilen
-          gizemli bir hastayla başlar. İleri evre Alzheimer
-          hastası Clara Single, konuşmayı neredeyse tamamen
-          bırakmış olmasına rağmen sürekli aynı şeyden söz
-          etmektedir: Kayıp bir günlük...
-          <br><br>
-          Kimsenin nereden geldiğini bilmediği zarflar,
-          ortadan kaybolan anılar ve ardında cevapsız sorular
-          bırakan bir geçmiş... Norris'in merakı, onu yalnızca
-          bir hastanın hikâyesine değil, kendi hayatının
-          karanlıkta kalmış sayfalarına da sürükler.
-          <br><br>
-          Aile bağlarının, aşkın ve güvenin sınandığı bu
-          yolculukta artık hiçbir şey göründüğü gibi değildir.
-        </p>
-
-        <div class="book-quote">
-          "Pusulanın yönü kaybolduğunda, geçmişin izleri
-          seni nereye götürecek?"
-        </div>
-
-        <a class="buy"
-           href="https://kaktussanat.com/urun/kirik-pusula/"
-           target="_blank"
-           rel="noopener noreferrer">
-          Kırık Pusula'yı satın al ↗
-        </a>
+  <div class="book-collection" aria-label="Kitap koleksiyonu">
+    <div class="collection-stage" id="collectionStage" aria-live="polite">
+      <div class="collection-cover-wrap">
+        <img class="collection-cover" id="collectionCover" src="assets/kirik-pusula.jpg" alt="Kırık Pusula kitap kapağı">
       </div>
-    </article>
-
-    <!-- ÖLÜM NEFESİ -->
-    <article class="book">
-      <img src="assets/olum-nefesi.jpg"
-           alt="Ece Bozkurt - Ölüm Nefesi kitap kapağı">
-
-      <div class="book-copy">
-        <div class="book-no">02 · İkinci kitap</div>
-        <h3>Ölüm Nefesi</h3>
-        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
-
-        <div class="book-quote">
-          "Bazı nefesler aniden kesilmez. Yaşananın içinde
-          ömür boyu yankılanır."
+      <div class="collection-copy" id="collectionCopy">
+        <div class="collection-kicker" id="collectionKicker">01 · Birinci kitap</div>
+        <h3 class="collection-title" id="collectionTitle">Kırık Pusula</h3>
+        <div class="collection-series">Yırtılmış Günlüğün İçindekiler</div>
+        <div class="collection-quote" id="collectionQuote">“Bazı anılar silinir, bazılarıysa en derine saklanır.”</div>
+        <p class="collection-description" id="collectionDescription">Genç bir doktor olan Norris Chico için her şey, yeni başladığı hastanede kendisine emanet edilen gizemli bir hastayla başlar. İleri evre Alzheimer hastası Clara Single, konuşmayı neredeyse tamamen bırakmış olmasına rağmen sürekli aynı şeyden söz etmektedir: Kayıp bir günlük... Kimsenin nereden geldiğini bilmediği zarflar, ortadan kaybolan anılar ve ardında cevapsız sorular bırakan bir geçmiş, Norris'i kendi hayatının karanlıkta kalmış sayfalarına sürükler.</p>
+        <div class="collection-quote" id="collectionClosingQuote">“Pusulanın yönü kaybolduğunda, geçmişin izleri seni nereye götürecek?”</div>
+        <div class="collection-bottom">
+          <a class="buy" id="collectionBuy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">Kırık Pusula'yı satın al ↗</a>
+          <div class="collection-controls">
+            <button class="collection-arrow" id="collectionPrev" type="button" aria-label="Önceki kitap">‹</button>
+            <span class="collection-count" id="collectionCount">01 / 02</span>
+            <button class="collection-arrow" id="collectionNext" type="button" aria-label="Sonraki kitap">›</button>
+          </div>
         </div>
-
-        <p class="book-description">
-          Geçmişin sırları açığa çıktığında her şeyin sona
-          ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı
-          gerçekler, cevap olmaktan çok daha ağırdır.
-          <br><br>
-          Aegeus, hayatını değiştiren olayların ardından
-          yalnızca kaybettikleriyle değil, öğrendiği
-          gerçeklerin ağırlığıyla da mücadele etmek
-          zorundadır. Yıllarca aradığı ailesini, kimliğini
-          ve geçmişini öğrenmiştir. Ancak gerçekler ona
-          beklediği huzuru getirmek yerine, hayatının en
-          büyük hesaplaşmasını beraberinde getirir.
-          <br><br>
-          Geçmişte saklı kalanlar, bitmeyen bir intikam
-          ve hiç beklemediği yerden gelen ihanetler,
-          Aegeus'u giderek daha karanlık bir yolculuğa
-          sürükler.
-        </p>
-
-        <div class="book-quote">
-          "Peki, insan geçmişinin yükünden kurtulabilir mi?"
-        </div>
-
-        <a class="buy"
-           href="https://kaktussanat.com/urun/olum-nefesi/"
-           target="_blank"
-           rel="noopener noreferrer">
-          Ölüm Nefesi'ni satın al ↗
-        </a>
       </div>
-    </article>
-
+    </div>
+    <div class="collection-dots" aria-label="Kitap seçimi">
+      <button class="collection-dot" type="button" data-book="0" aria-label="Kırık Pusula" aria-current="true"></button>
+      <button class="collection-dot" type="button" data-book="1" aria-label="Ölüm Nefesi" aria-current="false"></button>
+    </div>
+    <div class="collection-hint">Kitapları keşfetmek için okları kullan</div>
   </div>
+
+  <script>
+    (() => {
+      const books = [
+        {number:'01 · Birinci kitap', title:'Kırık Pusula', image:'assets/kirik-pusula.jpg', alt:'Kırık Pusula kitap kapağı', quote:'“Bazı anılar silinir, bazılarıysa en derine saklanır.”', description:'Genç bir doktor olan Norris Chico için her şey, yeni başladığı hastanede kendisine emanet edilen gizemli bir hastayla başlar. İleri evre Alzheimer hastası Clara Single, konuşmayı neredeyse tamamen bırakmış olmasına rağmen sürekli aynı şeyden söz etmektedir: Kayıp bir günlük... Kimsenin nereden geldiğini bilmediği zarflar, ortadan kaybolan anılar ve ardında cevapsız sorular bırakan bir geçmiş, Norris’i kendi hayatının karanlıkta kalmış sayfalarına sürükler.', closing:'“Pusulanın yönü kaybolduğunda, geçmişin izleri seni nereye götürecek?”', buy:'Kırık Pusula’yı satın al ↗', url:'https://kaktussanat.com/urun/kirik-pusula/'},
+        {number:'02 · İkinci kitap', title:'Ölüm Nefesi', image:'assets/olum-nefesi.jpg', alt:'Ölüm Nefesi kitap kapağı', quote:'“Bazı nefesler aniden kesilmez. Yaşananın içinde ömür boyu yankılanır.”', description:'Geçmişin sırları açığa çıktığında her şeyin sona ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı gerçekler, cevap olmaktan çok daha ağırdır. Aegeus, hayatını değiştiren olayların ardından yalnızca kaybettikleriyle değil, öğrendiği gerçeklerin ağırlığıyla da mücadele etmek zorundadır. Yıllarca aradığı ailesini, kimliğini ve geçmişini öğrenmiştir. Ancak gerçekler ona beklediği huzuru getirmek yerine, hayatının en büyük hesaplaşmasını beraberinde getirir.', closing:'“Peki, insan geçmişinin yükünden kurtulabilir mi?”', buy:'Ölüm Nefesi’ni satın al ↗', url:'https://kaktussanat.com/urun/olum-nefesi/'}
+      ];
+      let current = 0;
+      const stage = document.getElementById('collectionStage');
+      const cover = document.getElementById('collectionCover');
+      const copy = document.getElementById('collectionCopy');
+      const fields = {
+        kicker:document.getElementById('collectionKicker'), title:document.getElementById('collectionTitle'),
+        quote:document.getElementById('collectionQuote'), description:document.getElementById('collectionDescription'),
+        closing:document.getElementById('collectionClosingQuote'), buy:document.getElementById('collectionBuy'),
+        count:document.getElementById('collectionCount')
+      };
+      const dots = [...document.querySelectorAll('.collection-dot')];
+      function showBook(index){
+        current = (index + books.length) % books.length;
+        const b = books[current];
+        stage.classList.add('is-changing');
+        window.setTimeout(() => {
+          cover.src = b.image; cover.alt = b.alt;
+          fields.kicker.textContent = b.number; fields.title.textContent = b.title;
+          fields.quote.textContent = b.quote; fields.description.textContent = b.description;
+          fields.closing.textContent = b.closing; fields.buy.textContent = b.buy; fields.buy.href = b.url;
+          fields.count.textContent = `0${current+1} / 0${books.length}`;
+          dots.forEach((dot,i)=>dot.setAttribute('aria-current',String(i===current)));
+          copy.style.animation='none'; void copy.offsetWidth; copy.style.animation='';
+          stage.classList.remove('is-changing');
+        }, 260);
+      }
+      document.getElementById('collectionPrev').addEventListener('click',()=>showBook(current-1));
+      document.getElementById('collectionNext').addEventListener('click',()=>showBook(current+1));
+      dots.forEach(dot=>dot.addEventListener('click',()=>showBook(Number(dot.dataset.book))));
+    })();
+  </script>
 
   <p style="text-align:center;color:#8e887f;font-size:12px;margin-top:35px">
     Kitaplar şu anda Kaktüs Sanat üzerinden satışta.
