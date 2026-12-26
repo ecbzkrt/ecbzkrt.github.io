@@ -10,24 +10,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#111115;--panel:#19181d;--burgundy:#762d3b;--burgundy-light:#a64d60;--champagne:#d8c6a5;--cream:#eee9e1;--muted:#aaa4a0;--line:rgba(216,198,165,.2)}
+    :root{--bg:#101010;--panel:#171717;--gold:#762d3b;--cream:#eee8dd;--muted:#aaa39a;--line:rgba(118,45,59,.38);--rose:#9b3d50;--rose-light:#bd6575;--leaf:#465044}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif;line-height:1.65}
     a{color:inherit;text-decoration:none}
     .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
     header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
     .brand{font-family:"Cormorant Garamond",serif;font-size:27px;letter-spacing:.16em}
-    .brand span{color:var(--champagne)}
+    .brand span{color:var(--gold)}
     nav{display:flex;gap:30px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#d4cec5}
-    nav a:hover,.text-link:hover{color:var(--champagne)}
+    nav a:hover,.text-link:hover{color:var(--gold)}
     .hero{min-height:660px;display:grid;grid-template-columns:1fr 1.05fr;gap:45px;align-items:center;padding:70px 0 82px}
-    .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne)}
+    .eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
     h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.02}
     h1{font-size:clamp(58px,7vw,91px);margin:20px 0 22px;letter-spacing:-.025em}
-    h1 em{font-weight:400;color:var(--champagne)}
+    h1 em{font-weight:400;color:var(--gold)}
     .intro{max-width:470px;color:#c0b9af;font-size:15px;line-height:1.9}
-    .cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:14px 21px;border:1px solid var(--burgundy);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
-    .cta:hover{background:var(--burgundy);color:#fff}
+    .cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:14px 21px;border:1px solid var(--gold);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
+    .cta:hover{background:var(--gold);color:#fff}
     .hero-art{position:relative}
     .hero-art:before{content:"";position:absolute;inset:9% 4% 4% 12%;border:1px solid var(--line);transform:rotate(3deg)}
     .hero-art img{position:relative;display:block;width:100%;max-height:570px;object-fit:cover;object-position:center;border:1px solid rgba(255,255,255,.08);box-shadow:0 25px 75px #0009}
@@ -45,16 +45,16 @@
   background:#0d0d0d;
   box-shadow:0 12px 30px #0008;
 }
-    .book-no{font-size:10px;letter-spacing:.22em;color:var(--champagne);text-transform:uppercase}
+    .book-no{font-size:10px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
     .book h3{font-size:38px;margin:9px 0 3px}
-    .series{font-family:"Cormorant Garamond",serif;color:var(--champagne);font-size:18px}
+    .series{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:18px}
     .book p{font-size:12px;color:var(--muted);margin:16px 0 20px}
-    .buy{display:inline-block;padding:12px 15px;background:var(--burgundy);color:#fff;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-    .buy:hover{background:#a34a5d;color:#fff}
+    .buy{display:inline-block;padding:12px 15px;background:var(--gold);color:#171411;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+    .buy:hover{background:#914052;color:#fff}
     .about{max-width:760px;margin:auto;text-align:center}
     .about h2{font-size:clamp(42px,5vw,58px);margin:12px 0 20px}
     .about p{color:#bdb6ac;font-size:14px;line-height:2}
-    .note{margin-top:25px;color:var(--champagne);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
+    .note{margin-top:25px;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
     footer{border-top:1px solid var(--line);padding:30px 0;color:#8e887f;font-size:11px;letter-spacing:.08em}
     .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     @media(max-width:760px){
@@ -129,190 +129,130 @@
     margin-bottom: 30px;
   }
 }
-
-    /* BLACK / BURGUNDY / SILVER — animated book collection */
-    body{background:radial-gradient(ellipse at 50% 38%,#171017 0%,#09090c 58%);}
-    .brand span{color:var(--champagne)}
-    nav a:hover,.text-link:hover{color:var(--burgundy-light)}
-    .eyebrow{color:#aeb5c0}
-    h1 em{color:#aeb5c0}
-    .cta{border-color:#8a394b;transition:background .35s,border-color .35s,transform .35s}
-    .cta:hover{background:#762d3b;border-color:#a34a5d;transform:translateY(-2px)}
-    .section{border-top-color:rgba(174,181,194,.18)}
-    .section-head h2{color:#e1e4ea}
-    .series-intro strong,.series-quote{color:#b9c0cb}
-    .book-quote{color:#c3c9d2;border-left-color:#762d3b}
-    .book-no,.series{color:#d8c6a5}
-    .buy{background:#762d3b;color:#fff;border:1px solid #a34a5d;transition:.3s}
-    .buy:hover{background:#a34a5d;color:#fff;transform:translateY(-2px)}
-    .book-collection{position:relative;max-width:1040px;margin:0 auto;padding:22px 0 10px}
-    .collection-stage{position:relative;min-height:590px;display:grid;grid-template-columns:minmax(260px,.9fr) minmax(320px,1.1fr);align-items:center;gap:clamp(28px,6vw,78px);padding:clamp(22px,5vw,58px);overflow:hidden;border:1px solid rgba(216,198,165,.2);background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(118,45,59,.09) 52%,rgba(0,0,0,.2));box-shadow:0 28px 90px #0009;}
-    .collection-stage:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(118,45,59,.24),transparent 68%);left:12%;top:10%;pointer-events:none}
-    .collection-stage:after{content:"";position:absolute;inset:12px;border:1px solid rgba(197,203,213,.08);pointer-events:none}
-    .collection-cover-wrap{position:relative;z-index:1;display:flex;justify-content:center;perspective:1200px;}
-    .collection-cover{width:min(100%,330px);height:470px;object-fit:contain;filter:drop-shadow(0 28px 28px #000b);transform:rotateY(-8deg) rotateZ(-1deg);transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s;}
-    .collection-stage.is-changing .collection-cover{transform:translateY(16px) rotateY(13deg) rotateZ(2deg) scale(.94);filter:blur(3px) drop-shadow(0 28px 28px #000b);}
-    .collection-copy{position:relative;z-index:1;animation:copy-in .7s both}
-    @keyframes copy-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-    .collection-kicker{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#aeb5c0}
-    .collection-title{font-size:clamp(42px,5vw,64px);color:#eef0f4;margin:14px 0 4px;line-height:.98}
-    .collection-series{font-family:"Cormorant Garamond",serif;color:#aeb5c0;font-size:20px}
-    .collection-quote{border-left:1px solid #8e4052;padding-left:17px;margin:26px 0;color:#c4c9d1;font:italic 23px/1.35 "Cormorant Garamond",serif}
-    .collection-description{font-size:13px;line-height:1.9;color:#b4b6bf;max-width:490px}
-    .collection-bottom{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:30px;flex-wrap:wrap}
-    .collection-controls{display:flex;align-items:center;gap:10px}
-    .collection-arrow{width:43px;height:43px;border:1px solid rgba(197,203,213,.45);border-radius:50%;background:transparent;color:#e5e8ed;font-size:20px;cursor:pointer;transition:.25s}
-    .collection-arrow:hover{background:#762d3b;border-color:#a34a5d;transform:scale(1.06)}
-    .collection-count{font-size:11px;letter-spacing:.18em;color:#aeb5c0;min-width:54px;text-align:center}
-    .collection-dots{display:flex;gap:8px;margin-top:25px;justify-content:center}
-    .collection-dot{width:26px;height:3px;border:0;background:#45454d;padding:0;cursor:pointer;transition:.3s}
-    .collection-dot[aria-current="true"]{width:52px;background:#a34a5d}
-    .collection-hint{text-align:center;color:#858994;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:18px}
-    @media(max-width:760px){
-      .collection-stage{grid-template-columns:1fr;gap:26px;min-height:0;padding:28px 20px 30px}
-      .collection-cover{height:360px;width:min(75vw,270px);transform:none}
-      .collection-stage.is-changing .collection-cover{transform:translateY(10px) scale(.96)}
-      .collection-copy{text-align:center}
-      .collection-quote{text-align:left;font-size:21px;margin:20px 0}
-      .collection-description{margin-inline:auto}
-      .collection-bottom{justify-content:center}
-    }
-    @media(prefers-reduced-motion:reduce){.collection-cover,.collection-copy,.collection-arrow{transition:none;animation:none}}
-
   
-/* --- Cinematic charcoal / burgundy / champagne book collection --- */
-body{
-  background:
-    radial-gradient(ellipse at 50% 34%, rgba(118,45,59,.18), transparent 42%),
-    radial-gradient(ellipse at 12% 78%, rgba(216,198,165,.035), transparent 34%),
-    linear-gradient(135deg,#111115 0%,#17151a 48%,#101014 100%);
-  background-attachment:fixed;
-}
-body:before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
-}
-.brand span,.eyebrow,h1 em,.note,.series{color:var(--champagne)}
-.collection-section{position:relative;overflow:hidden;padding-top:104px}
-.collection-heading{position:relative;z-index:2;margin-bottom:26px}
-.collection-heading h2{font-size:clamp(48px,6vw,76px);letter-spacing:-.025em}
-.collection-heading h2 em{color:var(--champagne);font-weight:400}
-.collection-heading p{color:#b6afb0}
-.collection-stage{
-  position:relative;min-height:690px;display:flex;align-items:center;justify-content:center;
-  isolation:isolate;padding:30px 68px 75px;
-}
-.stage-glow{
-  position:absolute;width:min(780px,75vw);height:520px;left:50%;top:50%;
-  transform:translate(-50%,-54%);z-index:-1;pointer-events:none;
-  background:radial-gradient(ellipse,rgba(118,45,59,.24) 0%,rgba(118,45,59,.09) 38%,transparent 72%);
-  filter:blur(16px);
-}
-.gallery-track{position:relative;width:100%;max-width:1080px;min-height:560px;display:flex;align-items:center;justify-content:center}
-.gallery-book{transition:transform .85s cubic-bezier(.2,.75,.2,1),opacity .7s ease,filter .7s ease}
-.active-book{
-  position:relative;z-index:3;width:min(850px,100%);min-height:520px;
-  display:grid;grid-template-columns:minmax(230px,.72fr) minmax(330px,1fr);
-  align-items:center;gap:clamp(30px,5vw,70px);padding:42px clamp(28px,4vw,58px);
-  border:1px solid rgba(216,198,165,.24);
-  background:linear-gradient(130deg,rgba(31,27,31,.96),rgba(18,17,21,.97) 62%,rgba(48,24,32,.88));
-  box-shadow:0 35px 100px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.045);
-  animation:gallery-enter .75s both;
-}
-@keyframes gallery-enter{from{opacity:.35;transform:translateY(15px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
-.cover-wrap{position:relative;justify-self:center;width:min(100%,300px);perspective:1000px}
-.active-cover{
-  display:block;width:100%;height:430px;object-fit:contain;
-  filter:drop-shadow(18px 24px 22px rgba(0,0,0,.55));
-  transform:rotateY(-7deg);transition:transform .8s cubic-bezier(.2,.75,.2,1);
-}
-.cover-wrap:hover .active-cover{transform:rotateY(0deg) translateY(-5px)}
-.cover-shine{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.cover-shine:after{
-  content:"";position:absolute;top:-30%;left:-80%;width:45%;height:160%;
-  transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);
-  animation:cover-glint 7s ease-in-out infinite;
-}
-@keyframes cover-glint{0%,55%{left:-80%}80%,100%{left:140%}}
-.active-copy{min-width:0;animation:copy-enter .65s .08s both}
-@keyframes copy-enter{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}
-.book-no{font-size:10px;letter-spacing:.24em;color:var(--champagne);text-transform:uppercase}
-.book-no span{color:var(--burgundy-light);padding:0 6px}
-.active-title{font-size:clamp(48px,6vw,76px);line-height:.98;margin:16px 0 7px;color:#f0eae2}
-.active-series{font:20px "Cormorant Garamond",serif;color:var(--champagne)}
-.active-quote{
-  margin:27px 0 20px;padding:0 0 0 17px;border-left:1px solid var(--burgundy-light);
-  color:#e2d1c0;font:italic 23px/1.35 "Cormorant Garamond",serif;
-}
-.active-description{font-size:12px;line-height:1.9;color:#bcb5b2;max-width:510px}
-.active-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:27px}
-.active-buy{background:var(--burgundy);color:#fff0e8;border:1px solid rgba(216,198,165,.22);padding:14px 18px;letter-spacing:.13em}
-.active-buy:hover{background:#914052;color:#fff}
-.active-buy span{color:var(--champagne);padding-left:8px}
-.gallery-count{display:flex;align-items:center;gap:12px;color:#cfc2b2;font-size:11px;letter-spacing:.18em;white-space:nowrap}
-.gallery-count i{display:block;width:28px;height:1px;background:var(--champagne);opacity:.55}
-.gallery-count .current-count{color:var(--champagne);font-size:15px}
-.side-book{
-  position:absolute;top:50%;width:210px;height:350px;z-index:1;opacity:.48;
-  filter:blur(.3px) brightness(.55);pointer-events:none;
-}
-.side-book img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 20px 25px #0009)}
-.side-left{left:-3%;transform:translate(-15%,-50%) rotateY(22deg) scale(.78)}
-.side-right{right:-3%;transform:translate(15%,-50%) rotateY(-22deg) scale(.78)}
-.gallery-arrow{
-  position:absolute;top:48%;z-index:5;width:48px;height:48px;border-radius:50%;
-  border:1px solid rgba(216,198,165,.48);background:rgba(18,17,21,.82);
-  color:var(--champagne);font:30px "Cormorant Garamond",serif;cursor:pointer;
-  transition:background .25s,transform .25s,border-color .25s;
-}
-.gallery-arrow:hover{background:var(--burgundy);border-color:var(--champagne);transform:scale(1.08)}
-.gallery-prev{left:1%}.gallery-next{right:1%}
-.gallery-footer{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:22px}
-.gallery-dots{display:flex;gap:9px}
-.gallery-dot{width:7px;height:7px;border-radius:50%;padding:0;border:1px solid var(--champagne);background:transparent;cursor:pointer}
-.gallery-dot.is-active{width:24px;border-radius:9px;background:var(--burgundy);border-color:var(--champagne)}
-.gallery-hint{font-size:9px;letter-spacing:.2em;color:#938a86}
-.series-signature{display:flex;align-items:center;justify-content:center;gap:20px;margin:0 auto;max-width:760px}
-.series-signature span{height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(216,198,165,.45))}
-.series-signature span:last-child{background:linear-gradient(90deg,rgba(216,198,165,.45),transparent)}
-.series-signature p{font:italic 19px "Cormorant Garamond",serif;color:var(--champagne);text-align:center}
-@media(max-width:900px){
- .collection-stage{padding-left:42px;padding-right:42px;min-height:650px}
- .active-book{grid-template-columns:minmax(180px,.65fr) 1fr;gap:28px;padding:32px}
- .active-cover{height:360px}.side-book{width:155px;height:280px;opacity:.28}
- .active-title{font-size:54px}
-}
-@media(max-width:680px){
- .collection-section{padding-top:70px}
- .collection-heading{margin-bottom:12px}
- .collection-stage{min-height:0;padding:20px 0 82px}
- .gallery-track{min-height:0}
- .active-book{width:100%;grid-template-columns:1fr;gap:18px;padding:24px 20px 26px}
- .cover-wrap{width:min(58%,220px)}
- .active-cover{height:300px;transform:none}
- .active-copy{text-align:center}
- .active-title{font-size:49px}
- .active-quote{font-size:21px;text-align:left;margin:20px 0 15px}
- .active-description{text-align:left;font-size:12px}
- .active-bottom{flex-direction:column;margin-top:20px}
- .side-book{display:none}
- .gallery-arrow{top:29%;width:40px;height:40px;background:rgba(18,17,21,.9)}
- .gallery-prev{left:3px}.gallery-next{right:3px}
- .gallery-footer{bottom:25px;white-space:nowrap}
- .series-signature{gap:10px}.series-signature p{font-size:17px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-}
+    /* Bordo gül dalları */
+    body{position:relative;overflow-x:hidden}
+    .wrap{position:relative;z-index:1}
+    .floral{
+      position:fixed;top:0;bottom:0;width:clamp(58px,8vw,112px);
+      height:100vh;z-index:0;pointer-events:none;overflow:visible;opacity:.88
+    }
+    .floral-left{left:0}
+    .floral-right{right:0;transform:scaleX(-1)}
+    .floral .stem{fill:none;stroke:#52604a;stroke-width:3;stroke-linecap:round}
+    .floral .leaf{
+      fill:#465044;stroke:#68735a;stroke-width:1;
+      transform-box:fill-box;transform-origin:center;
+      animation:leaf-sway 5s ease-in-out infinite alternate
+    }
+    .floral .flower{
+      opacity:0;transform-box:fill-box;transform-origin:center;
+      animation:rose-bloom 2.8s cubic-bezier(.2,.75,.25,1) forwards
+    }
+    .floral .flower:nth-of-type(2){animation-delay:.45s}
+    .floral .flower:nth-of-type(3){animation-delay:.9s}
+    .floral .petal{fill:#762d3b;stroke:#a64e60;stroke-width:1.2}
+    .floral .petal.light{fill:#9b3d50;stroke:#c06a7a}
+    .floral .center{fill:#d0a66b}
+    @keyframes rose-bloom{
+      0%{opacity:0;scale:.12}
+      65%{opacity:1;scale:1.12}
+      100%{opacity:.96;scale:1}
+    }
+    @keyframes leaf-sway{from{rotate:-3deg}to{rotate:3deg}}
+    @media(max-width:760px){.floral{width:38px;opacity:.38}}
+    @media(prefers-reduced-motion:reduce){
+      .floral .flower,.floral .leaf{animation:none;opacity:1}
+    }
+
+
+    /* Karakter arşivi */
+    .character-intro{max-width:760px;margin:0 auto 42px;text-align:center;color:#bdb6ac;font-size:14px;line-height:1.9}
+    .characters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch}
+    .character-card{min-width:0;overflow:hidden;background:linear-gradient(155deg,#211719,#141112 72%);border:1px solid rgba(189,151,103,.48);box-shadow:0 14px 36px #0005;display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .character-card:hover{transform:translateY(-5px);border-color:#c6a16c;box-shadow:0 20px 42px #0008}
+    .character-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;background:#211719}
+    .character-copy{padding:18px 17px 20px;display:flex;flex:1;flex-direction:column;text-align:center}
+    .character-name{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,2vw,29px);line-height:1.05;letter-spacing:.035em;color:#eee4d5;margin:0 0 8px}
+    .character-alias{font-family:"Cormorant Garamond",Georgia,serif;color:#c59a68;font-style:italic;font-size:18px;margin:-3px 0 8px}
+    .character-books{font-size:10px;letter-spacing:.09em;color:#c59a68;text-transform:uppercase;margin-bottom:13px}
+    .character-description{font-size:12px;line-height:1.8;color:#c4bcb2;margin:0}
+    .character-quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;line-height:1.35;font-style:italic;color:#d7b783;margin:15px 0 0}
+    .character-quote cite{display:block;font-family:Manrope,Arial,sans-serif;font-size:9px;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#9c8b78;margin-top:7px}
+    @media(max-width:980px){.characters{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+    @media(max-width:520px){.characters{grid-template-columns:1fr;gap:18px}.character-card{display:grid;grid-template-columns:42% 1fr;min-height:0}.character-card img{height:100%;min-height:230px;aspect-ratio:auto}.character-copy{padding:15px 13px;justify-content:center}.character-name{font-size:23px}.character-books{font-size:9px}.character-description{font-size:11px;line-height:1.65}.character-quote{font-size:16px;margin-top:10px}}
 
   </style>
 </head>
 <body>
-<div class="wrap">
+  <svg class="floral floral-left" viewBox="0 0 140 900" aria-hidden="true">
+    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
+    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
+    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
+    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
+    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
+    <g class="flower" transform="translate(65 510) scale(1)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(92 170) scale(0.78)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(30 820) scale(0.58)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    </svg>
+  <svg class="floral floral-right" viewBox="0 0 140 900" aria-hidden="true">
+    <path class="stem" d="M18 900 C75 760 10 650 66 520 S28 300 92 170 S88 70 105 10"/>
+    <path class="leaf" d="M47 720 C5 700 3 665 8 650 C42 654 58 680 47 720Z"/>
+    <path class="leaf" d="M52 590 C92 566 112 580 119 600 C89 620 64 615 52 590Z"/>
+    <path class="leaf" d="M38 390 C4 370 8 340 17 325 C48 343 53 368 38 390Z"/>
+    <path class="leaf" d="M75 245 C111 220 129 236 133 254 C105 275 83 268 75 245Z"/>
+    <g class="flower" transform="translate(65 510) scale(1)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(92 170) scale(0.78)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    <g class="flower" transform="translate(30 820) scale(0.58)">
+      <ellipse class="petal" rx="17" ry="23" transform="translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(72) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(144) translate(0 -13)"/>
+      <ellipse class="petal light" rx="17" ry="23" transform="rotate(216) translate(0 -13)"/>
+      <ellipse class="petal" rx="17" ry="23" transform="rotate(288) translate(0 -13)"/>
+      <circle class="center" r="7"/>
+    </g>
+    </svg>
+  <div class="wrap">
     <header>
       <a class="brand" href="#top">ECE <span>BOZKURT</span></a>
       <nav aria-label="Ana menü">
         <a href="#kitaplar">Kitaplar</a>
+        <a href="#karakterler">Karakterler</a>
         <a href="#hakkimda">Hakkımda</a>
         <a href="#iletisim">İletişim</a>
       </nav>
@@ -332,63 +272,199 @@ body:before{
       </section>
 
       
-<section class="section collection-section" id="kitaplar">
-  <div class="section-head collection-heading">
-    <div class="eyebrow">Yırtılmış Günlüğün İçindekiler · I — II</div>
-    <h2>Hikâyelerin <em>izinde</em></h2>
-    <p>Bir kapağı arala. Başka bir dünyanın içine düş.</p>
+<section class="section" id="kitaplar">
+  <div class="section-head">
+    <div class="eyebrow">Yırtılmış Günlüğün İçindekiler</div>
+    <h2>Kitaplar</h2>
+    <p>Her sayfada başka bir sır, her hikâyede unutulmaz bir iz.</p>
   </div>
 
-  <div class="collection-stage" aria-label="Kitap koleksiyonu">
-    <div class="stage-glow" aria-hidden="true"></div>
-    <button class="gallery-arrow gallery-prev" type="button" aria-label="Önceki kitap">‹</button>
-
-    <div class="gallery-track">
-      <article class="gallery-book side-book side-left" aria-hidden="true">
-        <img src="assets/olum-nefesi.jpg" alt="">
-      </article>
-
-      <article class="gallery-book active-book" aria-live="polite">
-        <div class="cover-wrap">
-          <img class="active-cover" src="assets/kirik-pusula.jpg" alt="Kırık Pusula kitap kapağı">
-          <span class="cover-shine" aria-hidden="true"></span>
-        </div>
-        <div class="active-copy">
-          <div class="book-no active-no">01 <span>/</span> BİRİNCİ KİTAP</div>
-          <h3 class="active-title">Kırık Pusula</h3>
-          <div class="series active-series">Yırtılmış Günlüğün İçindekiler</div>
-          <blockquote class="active-quote">“Bazı anılar silinir, bazılarıysa en derine saklanır.”</blockquote>
-          <p class="active-description">Genç bir doktor olan Norris Chico için her şey, yeni başladığı hastanede kendisine emanet edilen gizemli bir hastayla başlar. İleri evre Alzheimer hastası Clara Single, konuşmayı neredeyse tamamen bırakmış olmasına rağmen sürekli aynı şeyden söz etmektedir: Kayıp bir günlük... Kimsenin nereden geldiğini bilmediği zarflar, ortadan kaybolan anılar ve ardında cevapsız sorular bırakan bir geçmiş... Norris'in merakı, onu kendi hayatının karanlıkta kalmış sayfalarına da sürükler.</p>
-          <div class="active-bottom">
-            <a class="buy active-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KİTABI KEŞFET <span>↗</span></a>
-            <div class="gallery-count"><span class="current-count">01</span><i></i><span>02</span></div>
-          </div>
-        </div>
-      </article>
-
-      <article class="gallery-book side-book side-right" aria-hidden="true">
-        <img src="assets/olum-nefesi.jpg" alt="">
-      </article>
+  <div class="series-intro">
+    Bir günlük, birbirinden kopmuş hayatların ortak hikâyesini
+    saklayabilir mi? Geçmişin yarım kalmış hikâyeleri, kaybolan
+    anılar ve cevapsız sorular... <strong>Kırık Pusula</strong> ile
+    başlayan gizem, <strong>Ölüm Nefesi</strong> ile daha karanlık
+    bir hesaplaşmaya dönüşüyor.
+    <div class="series-quote">
+      "Bir insan, kendi geçmişinin enkazından yeniden doğabilir mi?"
     </div>
+  </div>
 
-    <button class="gallery-arrow gallery-next" type="button" aria-label="Sonraki kitap">›</button>
-    <div class="gallery-footer">
-      <div class="gallery-dots" role="group" aria-label="Kitap seçimi">
-        <button class="gallery-dot is-active" type="button" aria-label="Kırık Pusula" aria-pressed="true"></button>
-        <button class="gallery-dot" type="button" aria-label="Ölüm Nefesi" aria-pressed="false"></button>
+  <div class="books">
+
+    <!-- KIRIK PUSULA -->
+    <article class="book">
+      <img src="assets/kirik-pusula.jpg"
+           alt="Ece Bozkurt - Kırık Pusula kitap kapağı">
+
+      <div class="book-copy">
+        <div class="book-no">01 · Birinci kitap</div>
+        <h3>Kırık Pusula</h3>
+        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
+
+        <div class="book-quote">
+          "Bazı anılar silinir, bazılarıysa en derine saklanır."
+        </div>
+
+        <p class="book-description">
+          Genç bir doktor olan Norris Chico için her şey,
+          yeni başladığı hastanede kendisine emanet edilen
+          gizemli bir hastayla başlar. İleri evre Alzheimer
+          hastası Clara Single, konuşmayı neredeyse tamamen
+          bırakmış olmasına rağmen sürekli aynı şeyden söz
+          etmektedir: Kayıp bir günlük...
+          <br><br>
+          Kimsenin nereden geldiğini bilmediği zarflar,
+          ortadan kaybolan anılar ve ardında cevapsız sorular
+          bırakan bir geçmiş... Norris'in merakı, onu yalnızca
+          bir hastanın hikâyesine değil, kendi hayatının
+          karanlıkta kalmış sayfalarına da sürükler.
+          <br><br>
+          Aile bağlarının, aşkın ve güvenin sınandığı bu
+          yolculukta artık hiçbir şey göründüğü gibi değildir.
+        </p>
+
+        <div class="book-quote">
+          "Pusulanın yönü kaybolduğunda, geçmişin izleri
+          seni nereye götürecek?"
+        </div>
+
+        <a class="buy"
+           href="https://kaktussanat.com/urun/kirik-pusula/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Kırık Pusula'yı satın al ↗
+        </a>
       </div>
-      <span class="gallery-hint">GEÇİŞ İÇİN OKLARI KULLAN</span>
-    </div>
+    </article>
+
+    <!-- ÖLÜM NEFESİ -->
+    <article class="book">
+      <img src="assets/olum-nefesi.jpg"
+           alt="Ece Bozkurt - Ölüm Nefesi kitap kapağı">
+
+      <div class="book-copy">
+        <div class="book-no">02 · İkinci kitap</div>
+        <h3>Ölüm Nefesi</h3>
+        <div class="series">Yırtılmış Günlüğün İçindekiler</div>
+
+        <div class="book-quote">
+          "Bazı nefesler aniden kesilmez. Yaşananın içinde
+          ömür boyu yankılanır."
+        </div>
+
+        <p class="book-description">
+          Geçmişin sırları açığa çıktığında her şeyin sona
+          ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı
+          gerçekler, cevap olmaktan çok daha ağırdır.
+          <br><br>
+          Aegeus, hayatını değiştiren olayların ardından
+          yalnızca kaybettikleriyle değil, öğrendiği
+          gerçeklerin ağırlığıyla da mücadele etmek
+          zorundadır. Yıllarca aradığı ailesini, kimliğini
+          ve geçmişini öğrenmiştir. Ancak gerçekler ona
+          beklediği huzuru getirmek yerine, hayatının en
+          büyük hesaplaşmasını beraberinde getirir.
+          <br><br>
+          Geçmişte saklı kalanlar, bitmeyen bir intikam
+          ve hiç beklemediği yerden gelen ihanetler,
+          Aegeus'u giderek daha karanlık bir yolculuğa
+          sürükler.
+        </p>
+
+        <div class="book-quote">
+          "Peki, insan geçmişinin yükünden kurtulabilir mi?"
+        </div>
+
+        <a class="buy"
+           href="https://kaktussanat.com/urun/olum-nefesi/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Ölüm Nefesi'ni satın al ↗
+        </a>
+      </div>
+    </article>
+
   </div>
 
-  <div class="series-signature">
-    <span></span>
-    <p>Bir günlük, birbirinden kopmuş hayatların ortak hikâyesini saklayabilir mi?</p>
-    <span></span>
-  </div>
+  <p style="text-align:center;color:#8e887f;font-size:12px;margin-top:35px">
+    Kitaplar şu anda Kaktüs Sanat üzerinden satışta.
+    Yeni satış noktaları eklendikçe bu sayfa güncellenecektir.
+  </p>
 </section>
 
-<section class="section" id="hakkimda">
+
+      <section class="section" id="karakterler">
+        <div class="section-head">
+          <div class="eyebrow">Yırtılmış Günlüğün İçindekiler</div>
+          <h2>Karakterler</h2>
+          <p>Her hayatın ardında bir hikâye, her hikâyenin ardında bir sır var.</p>
+        </div>
+        <p class="character-intro">Kırık Pusula ve Ölüm Nefesi'nin yolları kesişen karakterlerini keşfedin. Geçmişin izleri, saklı kimlikler ve birbirine bağlanan hayatlar bu hikâyenin parçalarını oluşturuyor.</p>
+        <div class="characters">
+          <article class="character-card">
+            <img src="assets/norris-aegeus.webp" alt="Norris Chico, Aegeus karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Norris Chico</h3><div class="character-alias">Aegeus</div>
+              <div class="character-books">Kırık Pusula · Ölüm Nefesi</div>
+              <p class="character-description">Yeni başladığı hastanede karşılaştığı gizemli bir hasta, Norris'i kayıp bir günlüğün ve kendi geçmişinin karanlık sırlarının peşine sürükler. Öğrendiği gerçekler, hayatını geri dönülmez biçimde değiştirir.</p>
+            </div>
+          </article>
+          <article class="character-card">
+            <img src="assets/aiden.webp" alt="Aiden karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Aiden</h3>
+              <div class="character-books">Kırık Pusula · Ölüm Nefesi</div>
+              <p class="character-description">Norris'in en yakın dostu. Her gizemin ve her yolculuğun içinde, kendi geçmişinin sessiz yükünü de taşıyor.</p>
+              <blockquote class="character-quote">“Hayatın acımasız ve adil olmadığını küçüklüğümüzde öğrendik ve bırakalım böyle kalsın.”<cite>Aiden</cite></blockquote>
+            </div>
+          </article>
+          <article class="character-card">
+            <img src="assets/alex-live.webp" alt="Alex Live karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Alex Live</h3>
+              <div class="character-books">Kırık Pusula · Ölüm Nefesi</div>
+              <p class="character-description">Eliza'nın geçmişinden bugüne uzanan saplantısı, yıllar sonra başka hayatları da karanlığa sürükler.</p>
+            </div>
+          </article>
+          <article class="character-card">
+            <img src="assets/jessie-andrews.webp" alt="Jessie Andrews karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Jessie Andrews</h3>
+              <div class="character-books">Kırık Pusula · Ölüm Nefesi</div>
+              <p class="character-description">Yetimhanede başlayan dostluğu, yıllar sonra yeniden kesişen hayatların en güçlü bağlarından birine dönüşür.</p>
+            </div>
+          </article>
+          <article class="character-card">
+            <img src="assets/linda-hobber.webp" alt="Linda Hobber karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Linda Hobber</h3>
+              <div class="character-books">Kırık Pusula · Ölüm Nefesi</div>
+              <p class="character-description">Aegeus'un ikiz kardeşi. Geçmişin izini sürerken, onu korumak için kendi savaşını verir.</p>
+            </div>
+          </article>
+          <article class="character-card">
+            <img src="assets/clara-eliza.webp" alt="Clara Single ve Eliza Tolys karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Clara / Eliza</h3>
+              <div class="character-books">Kırık Pusula</div>
+              <p class="character-description">Geçmişinde Eliza, bugününde Clara. Bir günlükte saklı kalan hayatı, yıllar sonra yeniden anlatılmayı bekler.</p>
+              <blockquote class="character-quote">“Ve her zaman Eliza Tolys olarak kalacağım.”<cite>Eliza'nın Günlüğü</cite></blockquote>
+            </div>
+          </article>
+          <article class="character-card">
+            <img src="assets/eallard-tolys.webp" alt="Eallard Tolys karakter portresi" loading="lazy">
+            <div class="character-copy">
+              <h3 class="character-name">Eallard Tolys</h3>
+              <div class="character-books">Kırık Pusula</div>
+              <p class="character-description">Eliza'nın hayatına dokunan, geçmişin ve aşkın izlerini taşıyan adam.</p>
+              <blockquote class="character-quote">“Ben yanındayken kimse sana zarar veremez, Eliza.”<cite>Eallard</cite></blockquote>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="hakkimda">
         <div class="about">
           <div class="eyebrow">Yazar hakkında</div>
           <h2>Ece Bozkurt</h2>
@@ -414,71 +490,5 @@ body:before{
       </div>
     </footer>
   </div>
-
-<script>
-(() => {
-  const books = [
-    {
-      number:"01", label:"BİRİNCİ KİTAP", title:"Kırık Pusula",
-      cover:"assets/kirik-pusula.jpg", alt:"Kırık Pusula kitap kapağı",
-      quote:"“Bazı anılar silinir, bazılarıysa en derine saklanır.”",
-      description:"Genç bir doktor olan Norris Chico için her şey, yeni başladığı hastanede kendisine emanet edilen gizemli bir hastayla başlar. İleri evre Alzheimer hastası Clara Single, konuşmayı neredeyse tamamen bırakmış olmasına rağmen sürekli aynı şeyden söz etmektedir: Kayıp bir günlük... Kimsenin nereden geldiğini bilmediği zarflar, ortadan kaybolan anılar ve ardında cevapsız sorular bırakan bir geçmiş... Norris'in merakı, onu kendi hayatının karanlıkta kalmış sayfalarına da sürükler.",
-      url:"https://kaktussanat.com/urun/kirik-pusula/"
-    },
-    {
-      number:"02", label:"İKİNCİ KİTAP", title:"Ölüm Nefesi",
-      cover:"assets/olum-nefesi.jpg", alt:"Ölüm Nefesi kitap kapağı",
-      quote:"“Bazı nefesler aniden kesilmez. Yaşananın içinde ömür boyu yankılanır.”",
-      description:"Geçmişin sırları açığa çıktığında her şeyin sona ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı gerçekler, cevap olmaktan çok daha ağırdır. Aegeus, hayatını değiştiren olayların ardından yalnızca kaybettikleriyle değil, öğrendiği gerçeklerin ağırlığıyla da mücadele etmek zorundadır. Yıllarca aradığı ailesini, kimliğini ve geçmişini öğrenmiştir. Ancak gerçekler ona beklediği huzuru getirmek yerine, hayatının en büyük hesaplaşmasını beraberinde getirir. Geçmişte saklı kalanlar, bitmeyen bir intikam ve hiç beklemediği yerden gelen ihanetler, Aegeus'u giderek daha karanlık bir yolculuğa sürükler.",
-      url:"https://kaktussanat.com/urun/olum-nefesi/"
-    }
-  ];
-  let current = 0;
-  const $ = (s) => document.querySelector(s);
-  const cover = $(".active-cover"), title = $(".active-title");
-  const quote = $(".active-quote"), desc = $(".active-description");
-  const no = $(".active-no"), buy = $(".active-buy"), count = $(".current-count");
-  const left = $(".side-left img"), right = $(".side-right img");
-  const dots = [...document.querySelectorAll(".gallery-dot")];
-  const stage = $(".collection-stage");
-
-  function show(index, direction = 1) {
-    current = (index + books.length) % books.length;
-    const item = books[current], other = books[(current + 1) % books.length];
-    const previous = books[(current + books.length - 1) % books.length];
-    const active = $(".active-book");
-    active.style.animation = "none";
-    void active.offsetWidth;
-    active.style.animation = "";
-    cover.src = item.cover; cover.alt = item.alt;
-    title.textContent = item.title; quote.textContent = item.quote;
-    desc.textContent = item.description; no.innerHTML = item.number + ' <span>/</span> ' + item.label;
-    buy.href = item.url; count.textContent = item.number;
-    left.src = previous.cover; right.src = other.cover;
-    dots.forEach((dot, i) => {
-      dot.classList.toggle("is-active", i === current);
-      dot.setAttribute("aria-pressed", i === current ? "true" : "false");
-    });
-    stage.dataset.current = String(current);
-  }
-  $(".gallery-prev").addEventListener("click", () => show(current - 1, -1));
-  $(".gallery-next").addEventListener("click", () => show(current + 1, 1));
-  dots.forEach((dot, i) => dot.addEventListener("click", () => show(i, i > current ? 1 : -1)));
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowLeft") show(current - 1, -1);
-    if (e.key === "ArrowRight") show(current + 1, 1);
-  });
-  let startX = null;
-  stage.addEventListener("touchstart", e => { startX = e.changedTouches[0].clientX; }, {passive:true});
-  stage.addEventListener("touchend", e => {
-    if (startX === null) return;
-    const dx = e.changedTouches[0].clientX - startX;
-    if (Math.abs(dx) > 45) show(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
-    startX = null;
-  }, {passive:true});
-  show(0);
-})();
-</script>
-
 </body>
 </html>
