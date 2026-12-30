@@ -687,8 +687,8 @@ body:before{
         </div>
         <div class="feature-panel">
           <p>Mesajlar yayımlanmadan önce kontrol edilir. E-posta adresin herkese açık gösterilmez.</p>
-          <!-- Formspree endpointini kendi form kimliğinle değiştir: https://formspree.io/f/FORM_ID -->
-          <form class="reader-form" id="reader-form" action="https://formspree.io/f/FORM_ID" method="POST">
+          <!-- Okur defteri Formspree bağlantısı -->
+          <form class="reader-form" id="reader-form" action="https://formspree.io/f/xeakdjra" method="POST">
             <label>Adın veya takma adın<input name="name" type="text" maxlength="60" required placeholder="Defterde nasıl görünmek istersin?"></label>
             <label>E-posta (isteğe bağlı)<input name="email" type="email" maxlength="120" placeholder="Yanıt almak istersen"></label>
             <label>Mesajın<textarea name="message" maxlength="1200" required placeholder="Bu hikâyede sende kalan ne oldu?"></textarea></label>
@@ -822,9 +822,9 @@ body:before{
   const form = document.getElementById('reader-form');
   const status = document.getElementById('reader-status');
   form.addEventListener('submit', e => {
-    if (form.action.includes('FORM_ID')) {
+    if (!form.action.includes('/f/xeakdjra')) {
       e.preventDefault();
-      status.textContent = 'Okur defterini etkinleştirmek için README dosyasındaki Formspree bağlantı adımını tamamla.';
+      status.textContent = 'Form bağlantısı henüz etkin değil. Lütfen daha sonra tekrar dene.';
       status.style.color = '#d8c6a5';
     }
   });
