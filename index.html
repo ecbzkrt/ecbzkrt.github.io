@@ -446,9 +446,114 @@ body:before{
 @media(max-width:700px){.letters{grid-template-columns:1fr}.diary-book{height:300px}.secret-trigger{right:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){#diary-intro,.diary-cover,.letter-card{transition:none!important}}
 
+
+/* Yeni içerikler: ön okuma, yorumlar ve yazar günlüğü */
+.reading-section{position:relative}
+.excerpt-shell{display:grid;grid-template-columns:250px minmax(0,1fr);gap:clamp(24px,4vw,54px);max-width:1040px;margin:0 auto;padding:clamp(20px,3vw,38px);background:linear-gradient(145deg,#21191d,#141316);border:1px solid rgba(216,198,165,.24);box-shadow:0 22px 55px rgba(0,0,0,.24);transition:background .35s,border-color .35s}
+.excerpt-shell[data-book="olum"]{background:linear-gradient(145deg,#191a20,#111217);border-color:rgba(166,77,96,.38)}
+.excerpt-sidebar{display:flex;align-items:center;flex-direction:column;text-align:center;padding:5px 0 0}
+.excerpt-cover-frame{width:min(100%,210px);padding:8px;background:linear-gradient(145deg,rgba(216,198,165,.24),rgba(118,45,59,.2));box-shadow:0 18px 38px #0008}
+.excerpt-cover-frame img{display:block;width:100%;height:280px;object-fit:contain;background:#0d0d0f}
+.excerpt-series{margin-top:25px;color:var(--champagne);font:italic 16px "Cormorant Garamond",serif}
+.excerpt-sidebar h3{font-size:34px;margin:10px 0 4px}
+.excerpt-sidebar p{margin:0;color:#a59c98;font-size:10px;letter-spacing:.08em}
+.excerpt-spoiler-note{margin-top:17px;padding:6px 10px;border:1px solid rgba(216,198,165,.28);color:var(--champagne);font-size:8px;letter-spacing:.18em}
+.excerpt-main{min-width:0}
+.excerpt-tabs{display:flex;gap:10px;flex-wrap:wrap}
+.excerpt-tab{padding:10px 14px;border:1px solid rgba(216,198,165,.28);background:transparent;color:#c9beb5;font:500 14px "Cormorant Garamond",serif;cursor:pointer;transition:.25s}
+.excerpt-tab:hover,.excerpt-tab.is-active{background:var(--burgundy);border-color:var(--champagne);color:#fff}
+.reader-tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:21px 0 12px}
+.reader-tools>span{margin-right:auto;color:#928782;font-size:8px;letter-spacing:.16em}
+.reader-tools button{min-width:34px;padding:7px 9px;border:1px solid rgba(216,198,165,.2);background:rgba(0,0,0,.14);color:#d8c6a5;font:11px Manrope;cursor:pointer}
+.reader-tools button:hover,.reader-tools button[aria-pressed="true"]{background:var(--burgundy);border-color:var(--champagne);color:#fff}
+.excerpt-paper{--excerpt-size:1.02rem;min-height:360px;padding:clamp(22px,4vw,42px);background:linear-gradient(145deg,rgba(11,10,12,.78),rgba(23,18,20,.92));border:1px solid rgba(216,198,165,.16);box-shadow:inset 0 0 45px rgba(0,0,0,.2);transition:background .3s,color .3s,box-shadow .3s}
+.excerpt-paper.is-paper{background:#e9dfce;color:#332a27;box-shadow:inset 0 0 35px rgba(80,52,34,.08)}
+.excerpt-panel[hidden]{display:none}
+.excerpt-chapter-label{display:block;margin-bottom:24px;color:var(--burgundy-light);font-size:8px;letter-spacing:.2em}
+.excerpt-panel p{max-width:690px;margin:0 auto 18px;color:#d4cbc2;font:400 var(--excerpt-size)/2 "Cormorant Garamond",Georgia,serif;text-align:left;transition:font-size .2s}
+.excerpt-paper.is-paper .excerpt-panel p{color:#332a27}
+.excerpt-panel .excerpt-final-line{margin-top:27px;color:var(--champagne);font:italic 23px/1.4 "Cormorant Garamond",serif;text-align:center}
+.excerpt-paper.is-paper .excerpt-final-line{color:#7b3542}
+.excerpt-note{color:#968d87;font-size:10px;line-height:1.8;margin:15px 0 0}
+.excerpt-buy{display:inline-block;margin-top:15px;color:var(--champagne);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.excerpt-buy:hover{color:#fff}
+.excerpt-shell.is-focus{grid-template-columns:minmax(0,1fr)}
+.excerpt-shell.is-focus .excerpt-sidebar{display:none}
+.excerpt-shell.is-focus .excerpt-paper{max-width:860px;margin:auto}
+.review-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1000px;margin:0 auto}
+.review-card{min-width:0;padding:25px;background:linear-gradient(145deg,#211a1e,#151316);border:1px solid rgba(216,198,165,.22);box-shadow:0 14px 34px rgba(0,0,0,.19)}
+.review-card blockquote{margin:0;color:#e1d6ca;font:italic 22px/1.55 "Cormorant Garamond",serif}
+.review-card .review-meta{margin:20px 0 0;color:var(--champagne);font-size:10px;letter-spacing:.1em}
+.review-meta span{color:#938985}
+.review-empty{max-width:730px;margin:0 auto;padding:35px 28px;text-align:center;border:1px solid rgba(216,198,165,.2);background:linear-gradient(145deg,#1d191d,#131215)}
+.review-empty-mark{display:block;color:var(--burgundy-light);font-size:22px}
+.review-empty h3{margin:12px 0 8px;color:var(--cream);font-size:31px}
+.review-empty p{max-width:560px;margin:0 auto;color:#a9a19b;font-size:12px;line-height:1.9}
+.review-empty .cta{margin-top:22px}
+.reader-consent{display:flex;align-items:flex-start;gap:10px;color:#bdb6ac!important;font-size:10px!important;letter-spacing:0!important;text-transform:none!important;line-height:1.7}
+.reader-consent input{flex:0 0 16px;width:16px!important;height:16px;margin:2px 0 0!important;padding:0!important;accent-color:var(--burgundy)}
+.reader-consent span{display:block}
+.journal-entry{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(25px,4vw,54px);max-width:1000px;margin:0 auto;padding:clamp(20px,3vw,38px);background:linear-gradient(145deg,#21191d,#141316);border:1px solid rgba(216,198,165,.22);box-shadow:0 22px 55px rgba(0,0,0,.22)}
+.journal-entry-art{position:relative;display:grid;place-items:center;min-height:350px;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,rgba(166,77,96,.34),transparent 56%),linear-gradient(145deg,#281820,#100e11);border:1px solid rgba(216,198,165,.2)}
+.journal-entry-art:before,.journal-entry-art:after{content:"";position:absolute;width:190px;height:260px;border:1px solid rgba(216,198,165,.24);transform:rotate(-8deg)}
+.journal-entry-art:after{transform:rotate(7deg);border-color:rgba(166,77,96,.48)}
+.journal-initial{position:relative;z-index:1;color:var(--champagne);font:italic 150px/.9 "Cormorant Garamond",serif;text-shadow:0 10px 34px #0009}
+.journal-art-caption{position:absolute;bottom:20px;color:#b49d88;font-size:8px;letter-spacing:.25em}
+.journal-entry-copy{align-self:center}
+.journal-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--burgundy-light);font-size:8px;letter-spacing:.17em}
+.journal-meta time{color:var(--champagne)}
+.journal-entry-copy h3{margin:17px 0;color:var(--cream);font-size:clamp(32px,4vw,43px);line-height:1.08}
+.journal-entry-copy p{color:#bcb4ae;font-size:13px;line-height:2}
+.journal-entry-copy blockquote{margin:22px 0 0;color:var(--champagne);font:italic 23px/1.4 "Cormorant Garamond",serif}
+#scroll-progress{position:fixed;top:0;left:0;width:0;height:3px;z-index:10001;background:linear-gradient(90deg,var(--burgundy),var(--champagne));box-shadow:0 0 10px rgba(216,198,165,.3);pointer-events:none}
+#pointer-glow{position:fixed;top:0;left:0;width:360px;height:360px;z-index:0;pointer-events:none;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(166,77,96,.11) 0%,rgba(216,198,165,.045) 25%,transparent 68%);mix-blend-mode:screen}
+.wrap{position:relative;z-index:1}
+.js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .75s ease,transform .75s ease}
+.js [data-reveal].is-visible{opacity:1;transform:translateY(0)}
+@media(hover:hover) and (pointer:fine){#pointer-glow{opacity:1}}
+@media(max-width:900px){
+ .excerpt-shell{grid-template-columns:190px minmax(0,1fr);gap:25px;padding:22px}
+ .excerpt-cover-frame{width:170px}.excerpt-cover-frame img{height:230px}
+ .journal-entry{grid-template-columns:220px minmax(0,1fr)}
+ .journal-entry-art{min-height:300px}
+ .review-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ nav{width:100%;gap:18px;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:5px 0 9px;scrollbar-width:thin}
+ nav a{flex:0 0 auto}
+}
+@media(max-width:680px){
+ .excerpt-shell{grid-template-columns:1fr;padding:17px;gap:20px}
+ .excerpt-sidebar{display:grid;grid-template-columns:105px minmax(0,1fr);column-gap:16px;align-items:center;text-align:left}
+ .excerpt-cover-frame{grid-row:span 4;width:105px;padding:5px}
+ .excerpt-cover-frame img{height:145px}
+ .excerpt-series{margin-top:0;font-size:13px}
+ .excerpt-sidebar h3{font-size:27px;margin:4px 0}
+ .excerpt-sidebar p{font-size:9px}
+ .excerpt-spoiler-note{justify-self:start;margin-top:8px;font-size:7px}
+ .reader-tools{gap:6px;margin:14px 0 10px}
+ .reader-tools>span{width:100%;margin:0 0 3px}
+ .reader-tools button{font-size:10px}
+ .excerpt-paper{min-height:0;padding:22px 18px}
+ .excerpt-panel p{font-size:var(--excerpt-size);line-height:1.85}
+ .excerpt-panel .excerpt-final-line{font-size:21px}
+ .review-list{grid-template-columns:1fr}
+ .review-card{padding:20px}
+ .journal-entry{grid-template-columns:1fr;padding:17px;gap:20px}
+ .journal-entry-art{min-height:190px}
+ .journal-initial{font-size:112px}
+ .journal-entry-copy p{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .js [data-reveal]{opacity:1;transform:none;transition:none}
+ #pointer-glow{display:none}
+}
+
   </style>
 </head>
 <body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="pointer-glow" aria-hidden="true"></div>
   <div id="diary-intro" aria-label="Günlük açılışı">
     <div class="diary-scene">
       <div class="diary-book"><div class="diary-pages"></div><div class="diary-cover"><span>Yırtılmış<br>Günlüğün<br>İçindekiler</span></div></div>
@@ -475,9 +580,12 @@ body:before{
       <a class="brand" href="#top">ECE <span>BOZKURT</span></a>
       <nav aria-label="Ana menü">
         <a href="#kitaplar">Kitaplar</a>
+        <a href="#kitaptan-bir-sayfa">Ön okuma</a>
         <a href="#kitap-evreni">Kitap evreni</a>
         <a href="#okur-defteri">Okur defteri</a>
+        <a href="#yorumlar">Okur yorumları</a>
         <a href="#karakterler">Karakterler</a>
+        <a href="#yazar-gunlugu">Yazar günlüğü</a>
         <a href="#hakkimda">Hakkımda</a>
         <a href="#iletisim">İletişim</a>
       </nav>
@@ -554,6 +662,60 @@ body:before{
   </div>
 </section>
 
+
+
+      <section class="section reading-section" id="kitaptan-bir-sayfa">
+        <div class="section-head">
+          <div class="eyebrow">Yırtılmış Günlüğün İçindekiler · Ön okuma</div>
+          <h2>Kitaplardan <em>bir sayfa</em></h2>
+          <p>Hikâyenin sesini, kendi cümlelerinden tanı. İki kitaptan spoiler içermeyen kısa pasajlar.</p>
+        </div>
+
+        <div class="excerpt-shell" data-book="kirik">
+          <aside class="excerpt-sidebar">
+            <div class="excerpt-cover-frame">
+              <img id="excerpt-cover" src="assets/kirik-pusula.jpg" alt="Kırık Pusula kitap kapağı" loading="lazy">
+            </div>
+            <span class="excerpt-series">Yırtılmış Günlüğün İçindekiler</span>
+            <h3 id="excerpt-book-title">Kırık Pusula</h3>
+            <p id="excerpt-book-subtitle">Birinci kitap · Ön okuma seçkisi</p>
+            <span class="excerpt-spoiler-note">SPOILER İÇERMEZ</span>
+          </aside>
+
+          <div class="excerpt-main">
+            <div class="excerpt-tabs" role="tablist" aria-label="Ön okuma kitabı seç">
+              <button class="excerpt-tab is-active" type="button" role="tab" aria-selected="true" data-excerpt-tab="kirik">Kırık Pusula</button>
+              <button class="excerpt-tab" type="button" role="tab" aria-selected="false" data-excerpt-tab="olum">Ölüm Nefesi</button>
+            </div>
+
+            <div class="reader-tools" aria-label="Okuma ayarları">
+              <span>OKUMA AYARLARI</span>
+              <button type="button" data-font-step="-1" aria-label="Yazıyı küçült">A−</button>
+              <button type="button" data-font-step="1" aria-label="Yazıyı büyüt">A+</button>
+              <button type="button" id="reading-tone" aria-pressed="false">Kâğıt modu</button>
+              <button type="button" id="reading-focus" aria-pressed="false">Odak modu</button>
+            </div>
+
+            <div class="excerpt-paper" id="excerpt-paper">
+              <article class="excerpt-panel is-active" data-excerpt-panel="kirik" role="tabpanel">
+                <span class="excerpt-chapter-label">KIRIK PUSULA · ROMANDAN</span>
+                <p>Hayatımın bugün geri dönülemez bir şekilde değişeceğini bilseydim, çalıştığım önceki hastanelerde o kadar meraklı davranmaz, burnumu her işe sokup kendimi tehlikeye atmazdım. Belki de o zaman, beni buraya sürükleyen o görünmez zincirin ilk halkasını hiç takmamış olurdum. Bu yeni hastaneye yolum düşmez, ruhumu daraltan bu korkunç labirentin kapısında bulmazdım kendimi.</p>
+                <p>Her şey, sıradan bir iş günü gibi görünen o sabah, bir hastanın sorumluluğunun bana verilmesiyle başladı. O an, merakımın beni hangi karanlık kuyulara sürükleyeceğinden habersiz, her zamanki heyecanımla yeni bir gizeme adım atmaya hazırdım.</p>
+                <p class="excerpt-final-line">Merak, bazen insanın en büyük lanetidir.</p>
+              </article>
+
+              <article class="excerpt-panel" data-excerpt-panel="olum" role="tabpanel" hidden>
+                <span class="excerpt-chapter-label">ÖLÜM NEFESİ · ROMANDAN</span>
+                <p>Kendimi bildim bileli hep meraklı bir çocuktum. Yetimhanenin gri duvarları arasında sıkışmış hayat, benim için bir tür keşif alanına dönüşmüştü. Bahçenin arka tarafında, duvar diplerinde gezinen karıncaları, çamura bata çıka yürüyen kedileri saatlerce izlerdim. Rüzgârın kuru yaprakları sürüklerken çıkardığı hışırtı bile bana bir hikâye anlatıyor gibiydi. Diğer çocuklarla aram pek yoktu; gürültüleri, kavgaları, anlamsız yarışları bana hep uzak gelirdi. Yalnızlığı seçmiş gibiydim ya da yalnızlık beni seçmişti.</p>
+                <p>Yine de tamamen tek başıma değildim. Jessie ve Aiden vardı. Üçümüz, yetimhanenin kalabalığı içinde küçük, kopuk bir ada gibiydik. Jessie bizden küçüktü; ince sesi, ürkek bakışları vardı. Sanki biraz sert konuşsan kırılacakmış gibi.</p>
+                <p class="excerpt-final-line">Bazen bir hikâyenin başlangıcı, insanın hiç unutmadığı küçük bir andır.</p>
+              </article>
+            </div>
+            <p class="excerpt-note">Pasajlar kitapların içinden seçilmiştir. Devamını keşfetmek için kitap sayfalarını ziyaret edebilirsin.</p>
+            <a class="excerpt-buy" id="excerpt-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">Kırık Pusula'yı keşfet ↗</a>
+          </div>
+        </div>
+      </section>
 
       <section class="section world-section" id="kitap-evreni">
         <div class="section-head">
@@ -696,6 +858,22 @@ body:before{
 
       
 
+
+      <section class="section reviews-section" id="yorumlar">
+        <div class="section-head">
+          <div class="eyebrow">Okurlardan kalan izler</div>
+          <h2>Okur <em>yorumları</em></h2>
+          <p>Hikâyelerin okurlarda bıraktığı izlerden küçük bir seçki.</p>
+        </div>
+        <div class="review-list" id="review-list" aria-live="polite"></div>
+        <div class="review-empty" id="review-empty">
+          <span class="review-empty-mark">✦</span>
+          <h3>İlk satırlar için yer açıldı.</h3>
+          <p>Okur yorumları, yalnızca yayımlanmasına izin verilen ve onaylanan mesajlardan oluşacak. İlk yorumlar burada yerini aldığında bu alan dolmaya başlayacak.</p>
+          <a class="cta" href="#okur-defteri">Okur defterine bir not bırak ↗</a>
+        </div>
+      </section>
+
       <section class="section" id="okur-defteri">
         <div class="section-head">
           <div class="eyebrow">Okur defteri</div>
@@ -709,12 +887,36 @@ body:before{
             <label>Adın veya takma adın<input name="name" type="text" maxlength="60" required placeholder="Defterde nasıl görünmek istersin?"></label>
             <label>E-posta (isteğe bağlı)<input name="email" type="email" maxlength="120" placeholder="Yanıt almak istersen"></label>
             <label>Mesajın<textarea name="message" maxlength="1200" required placeholder="Bu hikâyede sende kalan ne oldu?"></textarea></label>
+            <label class="reader-consent"><input type="checkbox" name="publish_consent" value="yes"><span>Yorumumun, adım veya takma adımla internet sitesinde yayımlanmasına izin veriyorum.</span></label>
             <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
             <input type="hidden" name="_subject" value="Ece Bozkurt sitesi - Okur defteri mesajı">
             <button type="submit">Mesajımı bırak</button>
             <p class="reader-note" id="reader-status">Gönderdiğin mesaj Formspree aracılığıyla bana iletilir. Mesajlar kontrol edilmeden sitede yayımlanmaz; e-posta adresin herkese açık gösterilmez.</p>
           </form>
         </div>
+      </section>
+
+
+      <section class="section journal-section" id="yazar-gunlugu">
+        <div class="section-head">
+          <div class="eyebrow">Yazarın günlüğü · İlk kayıt</div>
+          <h2>Yazının <em>başladığı yer</em></h2>
+          <p>Hikâyelerin arkasında kalan küçük notlar, başlangıçlar ve yazma yolculuğundan izler.</p>
+        </div>
+        <article class="journal-entry" data-reveal>
+          <div class="journal-entry-art" aria-hidden="true">
+            <span class="journal-initial">E</span>
+            <span class="journal-art-caption">İLK SAYFA</span>
+          </div>
+          <div class="journal-entry-copy">
+            <div class="journal-meta"><time datetime="2026-12-30">30 Aralık 2026</time><span>YAZARIN NOT DEFTERİ · 01</span></div>
+            <h3>İlk satırlar, on üç yaşında</h3>
+            <p>Yazmaya başladığımda on üç yaşındaydım. İçimde birikenleri kendime sığdıramadığım bir dönemden geçiyordum. Wattpad'de açtığım ilk sayfa, benim için yalnızca bir hikâye paylaşma yeri değildi; kelimelerle kendime alan açtığım bir yerdi.</p>
+            <p>Zamanla o ilk satırlar, kendi karakterlerimi ve dünyalarımı kurduğum uzun bir yolculuğa dönüştü. <em>Kırık Pusula</em> ve <em>Ölüm Nefesi</em> de bu yolculuğun okurlarımla buluşan iki durağı oldu.</p>
+            <p>Yazmak benim için hâlâ kendimi ifade etmenin, iç dünyamı anlamlandırmanın ve bazen yeniden başlamanın bir yolu. Bu defterde yazma sürecimden notları, yeni fikirleri ve hikâyelerin arkasında kalan küçük ayrıntıları paylaşacağım.</p>
+            <blockquote>“Yazmak beni, kendimi iyileştirdi.”</blockquote>
+          </div>
+        </article>
       </section>
 
       <section class="section" id="hakkimda">
@@ -845,6 +1047,157 @@ body:before{
       status.style.color = '#d8c6a5';
     }
   });
+})();
+</script>
+
+
+<script>
+(() => {
+  const shell = document.querySelector('.excerpt-shell');
+  if (shell) {
+    const tabs = [...document.querySelectorAll('[data-excerpt-tab]')];
+    const panels = [...document.querySelectorAll('[data-excerpt-panel]')];
+    const cover = document.getElementById('excerpt-cover');
+    const title = document.getElementById('excerpt-book-title');
+    const subtitle = document.getElementById('excerpt-book-subtitle');
+    const buy = document.getElementById('excerpt-buy');
+    const paper = document.getElementById('excerpt-paper');
+    const books = {
+      kirik: {
+        title: 'Kırık Pusula',
+        subtitle: 'Birinci kitap · Ön okuma seçkisi',
+        cover: 'assets/kirik-pusula.jpg',
+        alt: 'Kırık Pusula kitap kapağı',
+        url: 'https://kaktussanat.com/urun/kirik-pusula/',
+        cta: "Kırık Pusula'yı keşfet ↗"
+      },
+      olum: {
+        title: 'Ölüm Nefesi',
+        subtitle: 'İkinci kitap · Ön okuma seçkisi',
+        cover: 'assets/olum-nefesi.jpg',
+        alt: 'Ölüm Nefesi kitap kapağı',
+        url: 'https://kaktussanat.com/urun/olum-nefesi/',
+        cta: "Ölüm Nefesi'ni keşfet ↗"
+      }
+    };
+    function selectExcerpt(key) {
+      const item = books[key] || books.kirik;
+      shell.dataset.book = key;
+      cover.src = item.cover;
+      cover.alt = item.alt;
+      title.textContent = item.title;
+      subtitle.textContent = item.subtitle;
+      buy.href = item.url;
+      buy.textContent = item.cta;
+      tabs.forEach(tab => {
+        const active = tab.dataset.excerptTab === key;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      panels.forEach(panel => {
+        const active = panel.dataset.excerptPanel === key;
+        panel.hidden = !active;
+        panel.classList.toggle('is-active', active);
+      });
+    }
+    tabs.forEach(tab => tab.addEventListener('click', () => selectExcerpt(tab.dataset.excerptTab)));
+
+    let fontSize = 1.02;
+    document.querySelectorAll('[data-font-step]').forEach(button => {
+      button.addEventListener('click', () => {
+        fontSize = Math.min(1.34, Math.max(.88, fontSize + Number(button.dataset.fontStep) * .08));
+        paper.style.setProperty('--excerpt-size', fontSize.toFixed(2) + 'rem');
+      });
+    });
+    const toneButton = document.getElementById('reading-tone');
+    toneButton.addEventListener('click', () => {
+      const active = paper.classList.toggle('is-paper');
+      toneButton.setAttribute('aria-pressed', active ? 'true' : 'false');
+      toneButton.textContent = active ? 'Gece modu' : 'Kâğıt modu';
+    });
+    const focusButton = document.getElementById('reading-focus');
+    focusButton.addEventListener('click', () => {
+      const active = shell.classList.toggle('is-focus');
+      focusButton.setAttribute('aria-pressed', active ? 'true' : 'false');
+      focusButton.textContent = active ? 'Normal görünüm' : 'Odak modu';
+    });
+    selectExcerpt('kirik');
+  }
+
+  const reviewList = document.getElementById('review-list');
+  const reviewEmpty = document.getElementById('review-empty');
+  if (reviewList && reviewEmpty) {
+    fetch('assets/okur-yorumlari.json', {cache:'no-store'})
+      .then(response => {
+        if (!response.ok) throw new Error('Yorum dosyası yüklenemedi.');
+        return response.json();
+      })
+      .then(data => {
+        const reviews = Array.isArray(data) ? data.filter(item =>
+          item && item.approved === true && item.consent === true &&
+          typeof item.message === 'string' && item.message.trim()
+        ) : [];
+        reviews.slice(0, 9).forEach(item => {
+          const card = document.createElement('article');
+          card.className = 'review-card';
+          const quote = document.createElement('blockquote');
+          quote.textContent = '“' + item.message.trim() + '”';
+          const meta = document.createElement('p');
+          meta.className = 'review-meta';
+          const name = document.createElement('strong');
+          name.textContent = item.name || 'Bir okur';
+          const book = document.createElement('span');
+          book.textContent = item.book ? ' · ' + item.book : '';
+          meta.append(name, book);
+          card.append(quote, meta);
+          reviewList.append(card);
+          addReveal(card);
+        });
+        reviewEmpty.hidden = reviews.length > 0;
+      })
+      .catch(() => {
+        reviewEmpty.hidden = false;
+        reviewEmpty.querySelector('p').textContent = 'Okur yorumları şu anda yüklenemiyor. Daha sonra yeniden deneyebilirsin.';
+      });
+  }
+
+  const revealTargets = document.querySelectorAll('.section-head, .book, .world-book-node, .character-card, .feature-panel, .excerpt-shell, .review-empty, .journal-entry');
+  function addReveal(element) {
+    if (!element.hasAttribute('data-reveal')) element.setAttribute('data-reveal', '');
+    if (observer) observer.observe(element);
+  }
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let observer = null;
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+  }
+  revealTargets.forEach(addReveal);
+  if (!observer) document.querySelectorAll('[data-reveal]').forEach(item => item.classList.add('is-visible'));
+
+  const progress = document.getElementById('scroll-progress');
+  function updateProgress() {
+    const total = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = total > 0 ? window.scrollY / total : 0;
+    progress.style.width = Math.min(100, Math.max(0, ratio * 100)) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  const glow = document.getElementById('pointer-glow');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (glow && finePointer && !reduceMotion) {
+    window.addEventListener('pointermove', event => {
+      glow.style.transform = 'translate3d(' + event.clientX + 'px,' + event.clientY + 'px,0) translate(-50%,-50%)';
+    }, {passive:true});
+  }
 })();
 </script>
 
