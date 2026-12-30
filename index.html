@@ -339,14 +339,71 @@ body:before{
 .diary-kicker{color:#d8c6a5;font:italic 22px 'Cormorant Garamond',serif;margin:0 0 18px}
 .diary-skip{border:1px solid rgba(216,198,165,.55);background:transparent;color:#eee8dd;padding:12px 20px;letter-spacing:.12em;text-transform:uppercase;font:10px Manrope;cursor:pointer}
 .diary-skip:hover{background:#762d3b}
-.world-map{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;max-width:850px;margin:35px auto 0}
-.world-book{padding:25px 20px;background:linear-gradient(145deg,#21181b,#141214);border:1px solid rgba(216,198,165,.27);text-align:center}
-.world-book h3{font-size:32px;color:#d8c6a5;margin:8px 0}
-.world-book p{font-size:12px;color:#bcb5b2;margin:0}
-.world-link{color:#d8c6a5;font-size:25px;text-align:center}
-.world-shared{grid-column:1/-1;text-align:center;color:#bcb5b2;font-size:12px;line-height:2;margin-top:8px}
-.world-shared strong{color:#d8c6a5;font-weight:500}
-.world-single{display:inline-block;margin:5px 4px;padding:5px 10px;border:1px solid rgba(216,198,165,.22);color:#d8c6a5;font-size:11px}
+.world-section{position:relative;overflow:hidden}
+.world-section:before{content:"";position:absolute;inset:8% 0 auto;height:520px;pointer-events:none;background:radial-gradient(ellipse at 18% 35%,rgba(118,45,59,.14),transparent 42%),radial-gradient(ellipse at 82% 65%,rgba(216,198,165,.07),transparent 38%)}
+.world-map{position:relative;max-width:1040px;margin:40px auto 0;padding:clamp(18px,3vw,34px);border:1px solid rgba(216,198,165,.2);background:linear-gradient(145deg,rgba(31,25,29,.94),rgba(17,16,19,.97));box-shadow:0 24px 70px rgba(0,0,0,.24)}
+.world-map-books{display:grid;grid-template-columns:minmax(0,1fr) 130px minmax(0,1fr);align-items:center;gap:18px}
+.world-book-node{min-width:0;min-height:205px;display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:20px;padding:18px;background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid rgba(216,198,165,.24);transition:transform .3s ease,border-color .3s ease,background .3s ease}
+.world-book-node:hover{transform:translateY(-4px);border-color:rgba(216,198,165,.62);background:linear-gradient(135deg,rgba(118,45,59,.2),rgba(255,255,255,.025))}
+.world-book-cover{display:block;width:100%;height:160px;overflow:hidden;background:#0d0d0e;box-shadow:0 12px 28px #0009}
+.world-book-cover img{display:block;width:100%;height:100%;object-fit:contain}
+.world-book-copy{display:flex;min-width:0;flex-direction:column;align-items:flex-start}
+.world-order{color:var(--champagne);font-size:9px;letter-spacing:.17em}
+.world-book-copy strong{margin:8px 0 6px;color:var(--cream);font:500 clamp(25px,3vw,36px)/1 "Cormorant Garamond",Georgia,serif}
+.world-book-subtitle{max-width:230px;color:#bcb5b2;font-size:11px;line-height:1.7}
+.world-open{margin-top:15px;color:var(--champagne);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.world-open b{padding-left:6px;font-size:13px;font-weight:400}
+.world-core{display:flex;align-items:center;flex-direction:column;gap:8px;text-align:center}
+.world-core-symbol{display:grid;place-items:center;width:54px;height:54px;border:1px solid rgba(216,198,165,.55);border-radius:50%;color:var(--champagne);font-size:22px;background:radial-gradient(circle,rgba(118,45,59,.45),rgba(20,17,20,.9));box-shadow:0 0 30px rgba(118,45,59,.25)}
+.world-core-title{color:var(--champagne);font-size:8px;letter-spacing:.18em;white-space:nowrap}
+.world-core-caption{max-width:112px;color:#8f8582;font:italic 13px/1.35 "Cormorant Garamond",serif}
+.world-connection{display:flex;align-items:center;justify-content:center;gap:12px;max-width:490px;margin:28px auto 32px}
+.world-connection span{height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(216,198,165,.4))}
+.world-connection span:last-child{background:linear-gradient(90deg,rgba(216,198,165,.4),transparent)}
+.world-connection i{color:var(--burgundy-light);font-style:normal;font-size:14px}
+.world-cast{padding-top:2px}
+.world-group-heading{text-align:center;margin:0 0 20px}
+.world-group-kicker{color:var(--burgundy-light);font-size:8px;letter-spacing:.2em}
+.world-group-heading h3{margin:6px 0 4px;color:var(--cream);font:500 28px/1.1 "Cormorant Garamond",Georgia,serif}
+.world-group-heading p{margin:0;color:#918a88;font-size:10px}
+.world-group-heading-secondary{margin-top:30px;margin-bottom:15px}
+.world-character-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.world-character-link{min-width:0;display:flex;align-items:center;gap:10px;padding:9px;background:rgba(255,255,255,.025);border:1px solid rgba(216,198,165,.15);transition:background .25s,border-color .25s,transform .25s}
+.world-character-link:hover{background:rgba(118,45,59,.18);border-color:rgba(216,198,165,.5);transform:translateY(-2px)}
+.world-character-link img{flex:0 0 40px;width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 25%;border:1px solid rgba(216,198,165,.42)}
+.world-character-link span{min-width:0;color:#d8cec4;font:500 14px/1.15 "Cormorant Garamond",Georgia,serif}
+.world-character-links-single{grid-template-columns:repeat(2,minmax(0,1fr));max-width:430px;margin:0 auto}
+.character-card[id]{scroll-margin-top:32px}
+.active-description-label{margin:24px 0 7px;color:var(--burgundy-light);font-size:8px;letter-spacing:.19em;text-transform:uppercase}
+.active-description{margin-top:0}
+@media(max-width:900px){
+ .world-map-books{grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr);gap:10px}
+ .world-book-node{grid-template-columns:82px minmax(0,1fr);gap:13px;padding:13px}
+ .world-book-cover{height:135px}
+ .world-character-links{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ .world-map{padding:15px;margin-top:25px}
+ .world-map-books{grid-template-columns:1fr;gap:12px}
+ .world-book-node{grid-template-columns:94px minmax(0,1fr);min-height:0;padding:13px}
+ .world-book-cover{height:132px}
+ .world-core{display:grid;grid-template-columns:42px 1fr;justify-items:start;text-align:left;column-gap:12px;row-gap:2px;width:min(260px,100%);margin:2px auto}
+ .world-core-symbol{grid-row:span 2;width:40px;height:40px;font-size:17px}
+ .world-core-title{align-self:end}
+ .world-core-caption{max-width:none;align-self:start}
+ .world-connection{margin:16px auto 22px}
+ .world-character-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .world-character-link{padding:8px;gap:7px}
+ .world-character-link img{flex-basis:34px;width:34px;height:34px}
+ .world-character-link span{font-size:13px}
+ .world-group-heading h3{font-size:25px}
+ .world-character-links-single{max-width:none}
+}
+@media(max-width:370px){
+ .world-book-node{grid-template-columns:78px minmax(0,1fr);gap:10px}
+ .world-book-cover{height:114px}
+ .world-character-links{grid-template-columns:1fr}
+}
 .feature-panel{max-width:850px;margin:32px auto 0;padding:28px;background:linear-gradient(145deg,#1c171a,#121113);border:1px solid rgba(216,198,165,.22)}
 .feature-panel h3{font-size:30px;margin:0 0 10px;color:#d8c6a5}
 .feature-panel p{font-size:13px;color:#bcb5b2;line-height:1.9}
@@ -450,7 +507,8 @@ body:before{
           <h3 class="active-title">Kırık Pusula</h3>
           <div class="series active-series">Yırtılmış Günlüğün İçindekiler</div>
           <blockquote class="active-quote">“Bazı anılar silinir, bazılarıysa en derine saklanır.”</blockquote>
-          <p class="active-description">Genç bir doktor olan Norris Chico için her şey, yeni başladığı hastanede kendisine emanet edilen gizemli bir hastayla başlar. İleri evre Alzheimer hastası Clara Single, konuşmayı neredeyse tamamen bırakmış olmasına rağmen sürekli aynı şeyden söz etmektedir: Kayıp bir günlük... Kimsenin nereden geldiğini bilmediği zarflar, ortadan kaybolan anılar ve ardında cevapsız sorular bırakan bir geçmiş... Norris'in merakı, onu kendi hayatının karanlıkta kalmış sayfalarına da sürükler.</p>
+          <div class="active-description-label">SPOILER VERMEDEN KISA ÖZET</div>
+          <p class="active-description">Genç doktor Norris Chico, yeni başladığı hastanede karşılaştığı Clara Single'ın geçmişine dair tuhaf bir ayrıntıyla karşılaşır: Clara, kayıp bir günlükten söz etmektedir. Bu günlük etrafında beliren zarflar ve cevapsız sorular, Norris'i yalnızca bir hastanın hikâyesine değil, kendi geçmişine uzanan bir araştırmanın içine çeker. Hafıza, aile bağları ve kimlik üzerine kurulu Kırık Pusula, okuru geçmişin hangi parçalarının unutulabileceğini ve hangilerinin iz bırakmaya devam ettiğini sorgulayan gizemli bir yolculuğa davet eder.</p>
           <div class="active-bottom">
             <a class="buy active-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KİTABI KEŞFET <span>↗</span></a>
             <div class="gallery-count"><span class="current-count">01</span><i></i><span>02</span></div>
@@ -481,6 +539,70 @@ body:before{
 </section>
 
 
+      <section class="section world-section" id="kitap-evreni">
+        <div class="section-head">
+          <div class="eyebrow">Yırtılmış Günlüğün İçindekiler · Evren haritası</div>
+          <h2>İki kitap, <em>tek bir evren</em></h2>
+          <p>Önce hikâyelerin kesiştiği noktaları, sonra bu dünyaya yön veren karakterleri keşfet.</p>
+        </div>
+
+        <div class="world-map" aria-label="Kitaplar ve karakterler arasındaki bağlantılar">
+          <div class="world-map-books">
+            <a class="world-book-node" href="#kitaplar" aria-label="Kırık Pusula kitabını incele">
+              <span class="world-book-cover"><img src="assets/kirik-pusula.jpg" alt="Kırık Pusula kitap kapağı" loading="lazy"></span>
+              <span class="world-book-copy">
+                <span class="world-order">01 · BİRİNCİ KİTAP</span>
+                <strong>Kırık Pusula</strong>
+                <span class="world-book-subtitle">Bir günlüğün peşinde başlayan gizem.</span>
+                <span class="world-open">Kitabı incele <b>↗</b></span>
+              </span>
+            </a>
+
+            <div class="world-core" aria-label="Ortak kitap evreni">
+              <span class="world-core-symbol">✦</span>
+              <span class="world-core-title">ORTAK EVREN</span>
+              <span class="world-core-caption">Yırtılmış Günlüğün İçindekiler</span>
+            </div>
+
+            <a class="world-book-node" href="#kitaplar" aria-label="Ölüm Nefesi kitabını incele">
+              <span class="world-book-cover"><img src="assets/olum-nefesi.jpg" alt="Ölüm Nefesi kitap kapağı" loading="lazy"></span>
+              <span class="world-book-copy">
+                <span class="world-order">02 · İKİNCİ KİTAP</span>
+                <strong>Ölüm Nefesi</strong>
+                <span class="world-book-subtitle">Geçmişin izinde yeni bir yolculuk.</span>
+                <span class="world-open">Kitabı incele <b>↗</b></span>
+              </span>
+            </a>
+          </div>
+
+          <div class="world-connection" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+
+          <div class="world-cast">
+            <div class="world-group-heading">
+              <span class="world-group-kicker">İKİ KİTAPTA DA</span>
+              <h3>Ortak karakterler</h3>
+              <p>İki hikâye boyunca izini sürdüğümüz isimler.</p>
+            </div>
+            <div class="world-character-links">
+              <a class="world-character-link" href="#character-norris"><img src="assets/norris-aegeus.webp" alt="" loading="lazy"><span>Norris / Aegeus</span></a>
+              <a class="world-character-link" href="#character-aiden"><img src="assets/aiden.webp" alt="" loading="lazy"><span>Aiden</span></a>
+              <a class="world-character-link" href="#character-alex"><img src="assets/alex-live.webp" alt="" loading="lazy"><span>Alex</span></a>
+              <a class="world-character-link" href="#character-jessie"><img src="assets/jessie-andrews.webp" alt="" loading="lazy"><span>Jessie</span></a>
+              <a class="world-character-link" href="#character-linda"><img src="assets/linda-hobber.webp" alt="" loading="lazy"><span>Linda</span></a>
+            </div>
+
+            <div class="world-group-heading world-group-heading-secondary">
+              <span class="world-group-kicker">KIRIK PUSULA'DA</span>
+              <h3>Bu hikâyeye özgü karakterler</h3>
+            </div>
+            <div class="world-character-links world-character-links-single">
+              <a class="world-character-link" href="#character-clara"><img src="assets/clara-eliza.webp" alt="" loading="lazy"><span>Clara / Eliza</span></a>
+              <a class="world-character-link" href="#character-eallard"><img src="assets/eallard-tolys.webp" alt="" loading="lazy"><span>Eallard</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="section character-section" id="karakterler">
         <div class="section-head">
           <div class="eyebrow">Yırtılmış Günlüğün İçindekiler · Karakter arşivi</div>
@@ -488,7 +610,7 @@ body:before{
           <p>Birbirine bağlanan hayatlar, saklı kimlikler ve unutulmayan sözler.</p>
         </div>
         <div class="character-grid">
-          <article class="character-card">
+          <article class="character-card" id="character-norris">
             <img class="character-portrait" src="assets/norris-aegeus.webp" alt="Norris Chico / Aegeus portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Norris Chico</h3><p class="character-alias">Aegeus</p>
@@ -497,7 +619,7 @@ body:before{
               <blockquote class="character-quote">“Merak, bazen insanın en büyük lanetidir.”<cite>Kırık Pusula</cite></blockquote>
             </div>
           </article>
-          <article class="character-card">
+          <article class="character-card" id="character-aiden">
             <img class="character-portrait" src="assets/aiden.webp" alt="Aiden Ryhs James portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Aiden Ryhs James</h3>
@@ -506,7 +628,7 @@ body:before{
               <blockquote class="character-quote">“Hayatın acımasız ve adil olmadığını küçüklüğümüzde öğrendik ve bırakalım böyle kalsın.”<cite>Ölüm Nefesi</cite></blockquote>
             </div>
           </article>
-          <article class="character-card">
+          <article class="character-card" id="character-alex">
             <img class="character-portrait" src="assets/alex-live.webp" alt="Alex Live portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Alex Live</h3>
@@ -515,7 +637,7 @@ body:before{
               <blockquote class="character-quote">“Bu günlüğü okumaya devam edersen sadece sen değil, yanındaki de yanacak.”<cite>Alex Live · Kırık Pusula</cite></blockquote>
             </div>
           </article>
-          <article class="character-card">
+          <article class="character-card" id="character-jessie">
             <img class="character-portrait" src="assets/jessie-andrews.webp" alt="Jessie Andrews portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Jessie Andrews</h3>
@@ -524,7 +646,7 @@ body:before{
               <blockquote class="character-quote">“Korkum yok. Sadece onu bulmak istiyorum.”<cite>Jessie Andrews · Kırık Pusula</cite></blockquote>
             </div>
           </article>
-          <article class="character-card">
+          <article class="character-card" id="character-linda">
             <img class="character-portrait" src="assets/linda-hobber.webp" alt="Linda Hobber portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Linda Hobber</h3>
@@ -533,7 +655,7 @@ body:before{
               <blockquote class="character-quote">“Aegeus'u bulmam gerek. Var mısın?”<cite>Linda Hobber · Kırık Pusula</cite></blockquote>
             </div>
           </article>
-          <article class="character-card">
+          <article class="character-card" id="character-clara">
             <img class="character-portrait" src="assets/clara-eliza.webp" alt="Clara Single / Eliza Hobber portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Clara Single</h3><p class="character-alias">Eliza Hobber</p>
@@ -542,7 +664,7 @@ body:before{
               <blockquote class="character-quote">“Ve her zaman Eliza Tolys olarak kalacağım.”<cite>Eliza'nın Günlüğü · Kırık Pusula</cite></blockquote>
             </div>
           </article>
-          <article class="character-card">
+          <article class="character-card" id="character-eallard">
             <img class="character-portrait" src="assets/eallard-tolys.webp" alt="Eallard Tolys portresi" loading="lazy">
             <div class="character-copy">
               <h3 class="character-name">Eallard Tolys</h3>
@@ -555,24 +677,7 @@ body:before{
       </section>
 
 
-      <section class="section" id="kitap-evreni">
-        <div class="section-head">
-          <div class="eyebrow">Yırtılmış Günlüğün İçindekiler · Evren haritası</div>
-          <h2>Birbirine bağlanan <em>hikâyeler</em></h2>
-          <p>İki kitap, ortak karakterler ve geçmişten bugüne uzanan izler.</p>
-        </div>
-        <div class="world-map">
-          <a class="world-book" href="#kitaplar"><div class="eyebrow">01 · Birinci kitap</div><h3>Kırık Pusula</h3><p>Günlükte saklı kalan geçmişin başlangıcı</p></a>
-          <div class="world-link" aria-hidden="true">⟷</div>
-          <a class="world-book" href="#kitaplar"><div class="eyebrow">02 · İkinci kitap</div><h3>Ölüm Nefesi</h3><p>Geçmişin açığa çıkan sırları ve hesaplaşma</p></a>
-          <div class="world-shared"><strong>İki kitapta yer alan karakterler</strong><br><span class="world-single">Norris Chico / Aegeus</span><span class="world-single">Aiden</span><span class="world-single">Alex</span><span class="world-single">Jessie</span><span class="world-single">Linda</span><br><strong>Yalnızca Kırık Pusula karakter arşivinde</strong><br><span class="world-single">Clara / Eliza</span><span class="world-single">Eallard</span></div>
-        </div>
-        <div class="feature-panel">
-          <h3>Karakterlerin izini sür</h3>
-          <p>Karakter kartlarına giderek isimleri, kitap bağlantılarını ve romandan seçilmiş alıntıları inceleyebilirsin.</p>
-          <a class="cta" href="#karakterler">Karakter arşivine git ↗</a>
-        </div>
-      </section>
+      
 
       <section class="section" id="okur-defteri">
         <div class="section-head">
@@ -629,14 +734,14 @@ body:before{
       number:"01", label:"BİRİNCİ KİTAP", title:"Kırık Pusula",
       cover:"assets/kirik-pusula.jpg", alt:"Kırık Pusula kitap kapağı",
       quote:"“Bazı anılar silinir, bazılarıysa en derine saklanır.”",
-      description:"Genç bir doktor olan Norris Chico için her şey, yeni başladığı hastanede kendisine emanet edilen gizemli bir hastayla başlar. İleri evre Alzheimer hastası Clara Single, konuşmayı neredeyse tamamen bırakmış olmasına rağmen sürekli aynı şeyden söz etmektedir: Kayıp bir günlük... Kimsenin nereden geldiğini bilmediği zarflar, ortadan kaybolan anılar ve ardında cevapsız sorular bırakan bir geçmiş... Norris'in merakı, onu kendi hayatının karanlıkta kalmış sayfalarına da sürükler.",
+      description:"Genç doktor Norris Chico, yeni başladığı hastanede karşılaştığı Clara Single'ın geçmişine dair tuhaf bir ayrıntıyla karşılaşır: Clara, kayıp bir günlükten söz etmektedir. Bu günlük etrafında beliren zarflar ve cevapsız sorular, Norris'i yalnızca bir hastanın hikâyesine değil, kendi geçmişine uzanan bir araştırmanın içine çeker. Hafıza, aile bağları ve kimlik üzerine kurulu Kırık Pusula, okuru geçmişin hangi parçalarının unutulabileceğini ve hangilerinin iz bırakmaya devam ettiğini sorgulayan gizemli bir yolculuğa davet eder.",
       url:"https://kaktussanat.com/urun/kirik-pusula/"
     },
     {
       number:"02", label:"İKİNCİ KİTAP", title:"Ölüm Nefesi",
       cover:"assets/olum-nefesi.jpg", alt:"Ölüm Nefesi kitap kapağı",
       quote:"“Bazı nefesler aniden kesilmez. Yaşananın içinde ömür boyu yankılanır.”",
-      description:"Geçmişin sırları açığa çıktığında her şeyin sona ereceğini düşünüyorsan yanılıyorsun. Çünkü bazı gerçekler, cevap olmaktan çok daha ağırdır. Aegeus, hayatını değiştiren olayların ardından yalnızca kaybettikleriyle değil, öğrendiği gerçeklerin ağırlığıyla da mücadele etmek zorundadır. Yıllarca aradığı ailesini, kimliğini ve geçmişini öğrenmiştir. Ancak gerçekler ona beklediği huzuru getirmek yerine, hayatının en büyük hesaplaşmasını beraberinde getirir. Geçmişte saklı kalanlar, bitmeyen bir intikam ve hiç beklemediği yerden gelen ihanetler, Aegeus'u giderek daha karanlık bir yolculuğa sürükler.",
+      description:"Aegeus, geçmişinden gelen sorular ve hayatında iz bırakan olayların ardından yeni bir döneme adım atar. Önünde duran mesele yalnızca yaşananları anlamak değil, öğrendikleriyle nasıl yaşayacağını ve kime güvenebileceğini de keşfetmektir. Dostluk, aidiyet, güven ve geçmişle yüzleşme temalarının iç içe geçtiği Ölüm Nefesi, Aegeus'un cevapların peşinde ilerlerken kendi sınırlarıyla da karşı karşıya kaldığı bir yolculuğu anlatır. Her şeyin göründüğü kadar basit olmadığı bu hikâyede, geçmişin gölgesi bugünün kararlarına eşlik eder.",
       url:"https://kaktussanat.com/urun/olum-nefesi/"
     }
   ];
