@@ -341,7 +341,7 @@ body:before{
 .diary-skip:hover{background:#762d3b}
 .world-section{position:relative;overflow:hidden}
 .world-section:before{content:"";position:absolute;inset:8% 0 auto;height:520px;pointer-events:none;background:radial-gradient(ellipse at 18% 35%,rgba(118,45,59,.14),transparent 42%),radial-gradient(ellipse at 82% 65%,rgba(216,198,165,.07),transparent 38%)}
-.world-map{position:relative;max-width:1040px;margin:40px auto 0;padding:clamp(18px,3vw,34px);border:1px solid rgba(216,198,165,.2);background:linear-gradient(145deg,rgba(31,25,29,.94),rgba(17,16,19,.97));box-shadow:0 24px 70px rgba(0,0,0,.24)}
+.world-map{position:relative;max-width:1100px;margin:40px auto 0;padding:clamp(12px,2vw,24px) 0;background:transparent;border:0;box-shadow:none}
 .world-map-books{display:grid;grid-template-columns:minmax(0,1fr) 130px minmax(0,1fr);align-items:center;gap:18px}
 .world-book-node{min-width:0;min-height:205px;display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:20px;padding:18px;background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid rgba(216,198,165,.24);transition:transform .3s ease,border-color .3s ease,background .3s ease}
 .world-book-node:hover{transform:translateY(-4px);border-color:rgba(216,198,165,.62);background:linear-gradient(135deg,rgba(118,45,59,.2),rgba(255,255,255,.025))}
@@ -361,18 +361,43 @@ body:before{
 .world-connection span{height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(216,198,165,.4))}
 .world-connection span:last-child{background:linear-gradient(90deg,rgba(216,198,165,.4),transparent)}
 .world-connection i{color:var(--burgundy-light);font-style:normal;font-size:14px}
-.world-cast{padding-top:2px}
-.world-group-heading{text-align:center;margin:0 0 20px}
-.world-group-kicker{color:var(--burgundy-light);font-size:8px;letter-spacing:.2em}
-.world-group-heading h3{margin:6px 0 4px;color:var(--cream);font:500 28px/1.1 "Cormorant Garamond",Georgia,serif}
-.world-group-heading p{margin:0;color:#918a88;font-size:10px}
-.world-group-heading-secondary{margin-top:30px;margin-bottom:15px}
-.world-character-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
-.world-character-link{min-width:0;display:flex;align-items:center;gap:10px;padding:9px;background:rgba(255,255,255,.025);border:1px solid rgba(216,198,165,.15);transition:background .25s,border-color .25s,transform .25s}
-.world-character-link:hover{background:rgba(118,45,59,.18);border-color:rgba(216,198,165,.5);transform:translateY(-2px)}
-.world-character-link img{flex:0 0 40px;width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 25%;border:1px solid rgba(216,198,165,.42)}
-.world-character-link span{min-width:0;color:#d8cec4;font:500 14px/1.15 "Cormorant Garamond",Georgia,serif}
-.world-character-links-single{grid-template-columns:repeat(2,minmax(0,1fr));max-width:430px;margin:0 auto}
+.world-cast{padding-top:4px}
+.world-group-heading{text-align:center;margin:0 0 26px}
+.world-group-kicker{color:var(--burgundy-light);font-size:9px;letter-spacing:.22em}
+.world-group-heading h3{margin:8px 0 6px;color:var(--cream);font:500 clamp(29px,3.4vw,38px)/1.08 "Cormorant Garamond",Georgia,serif}
+.world-group-heading p{margin:0;color:#918a88;font-size:11px}
+.world-group-heading-secondary{margin-top:42px;margin-bottom:22px}
+.world-character-links{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;max-width:940px;margin:0 auto;padding-top:28px}
+.world-character-links:before{content:"";position:absolute;top:8px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,rgba(216,198,165,.42) 12%,rgba(216,198,165,.42) 88%,transparent)}
+.world-character-link{position:relative;min-width:0;display:flex;align-items:center;flex-direction:column;gap:11px;padding:0 8px 10px;background:transparent;border:0;text-align:center;transition:transform .3s ease}
+.world-character-link:before{content:"";position:absolute;top:-20px;left:50%;width:1px;height:20px;background:rgba(216,198,165,.42)}
+.world-character-link:after{content:"";position:absolute;top:4px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:var(--burgundy-light);box-shadow:0 0 10px rgba(166,77,96,.65)}
+.world-character-link:hover{transform:translateY(-6px)}
+.world-character-link img{display:block;width:min(100%,132px);aspect-ratio:4/5;height:auto;object-fit:cover;object-position:center 24%;border:1px solid rgba(216,198,165,.42);padding:4px;background:linear-gradient(145deg,rgba(216,198,165,.18),rgba(118,45,59,.12));box-shadow:0 12px 28px rgba(0,0,0,.3);transition:border-color .3s,box-shadow .3s}
+.world-character-link:hover img{border-color:var(--champagne);box-shadow:0 18px 38px rgba(0,0,0,.45),0 0 22px rgba(118,45,59,.2)}
+.world-character-link span{min-width:0;color:#e4dcd2;font:500 19px/1.1 "Cormorant Garamond",Georgia,serif}
+.world-character-links-single{grid-template-columns:repeat(2,minmax(0,150px));justify-content:center;gap:45px;max-width:500px}
+.world-character-links-single:before{left:25%;right:25%}
+.world-exclusive-note{max-width:620px;margin:0 auto;color:#8f8582;font-size:10px;line-height:1.7;text-align:center}
+@media(max-width:900px){
+ .world-character-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}
+ .world-character-links:before{left:14%;right:14%}
+}
+@media(max-width:680px){
+ .world-map{padding:15px 0;margin-top:25px}
+ .world-character-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;padding-top:24px}
+ .world-character-links:before{left:18%;right:18%}
+ .world-character-link{gap:9px}
+ .world-character-link img{width:min(100%,116px)}
+ .world-character-link span{font-size:18px}
+ .world-group-heading-secondary{margin-top:34px}
+ .world-character-links-single{grid-template-columns:repeat(2,minmax(0,150px));gap:24px}
+ .world-character-links-single:before{left:25%;right:25%}
+}
+@media(max-width:360px){
+ .world-character-link img{width:min(100%,100px)}
+ .world-character-link span{font-size:16px}
+}
 .character-card[id]{scroll-margin-top:32px}
 .active-description-label{margin:24px 0 7px;color:var(--burgundy-light);font-size:8px;letter-spacing:.19em;text-transform:uppercase}
 .active-description{margin-top:0}
@@ -579,9 +604,9 @@ body:before{
 
           <div class="world-cast">
             <div class="world-group-heading">
-              <span class="world-group-kicker">İKİ KİTAPTA DA</span>
+              <span class="world-group-kicker">İKİ KİTABIN KESİŞTİĞİ NOKTA</span>
               <h3>Ortak karakterler</h3>
-              <p>İki hikâye boyunca izini sürdüğümüz isimler.</p>
+              <p>İki kitabın hikâyesinde de yer alan karakterler.</p>
             </div>
             <div class="world-character-links">
               <a class="world-character-link" href="#character-norris"><img src="assets/norris-aegeus.webp" alt="" loading="lazy"><span>Norris / Aegeus</span></a>
@@ -592,8 +617,9 @@ body:before{
             </div>
 
             <div class="world-group-heading world-group-heading-secondary">
-              <span class="world-group-kicker">KIRIK PUSULA'DA</span>
-              <h3>Bu hikâyeye özgü karakterler</h3>
+              <span class="world-group-kicker">YALNIZCA İLK KİTAPTA</span>
+              <h3>Kırık Pusula’ya özgü karakterler</h3>
+              <p class="world-exclusive-note">Bu iki karakterin bağlantısı yalnızca ilk kitabın hikâyesinde yer alır.</p>
             </div>
             <div class="world-character-links world-character-links-single">
               <a class="world-character-link" href="#character-clara"><img src="assets/clara-eliza.webp" alt="" loading="lazy"><span>Clara / Eliza</span></a>
