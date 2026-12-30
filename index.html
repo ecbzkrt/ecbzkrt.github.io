@@ -427,7 +427,7 @@ body:before{
 .reader-form textarea{min-height:130px;resize:vertical}
 .reader-form button{justify-self:start;border:1px solid #d8c6a5;background:#762d3b;color:#fff;padding:13px 19px;font:10px Manrope;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
 .reader-note{font-size:11px;color:#92877f;line-height:1.8}
-@media(max-width:700px){.world-map{grid-template-columns:1fr;gap:10px}.world-link{transform:rotate(90deg)}.world-shared{grid-column:auto}.letters{grid-template-columns:1fr}.diary-book{height:300px}.secret-trigger{right:12px;bottom:12px}}
+@media(max-width:700px){.letters{grid-template-columns:1fr}.diary-book{height:300px}.secret-trigger{right:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){#diary-intro,.diary-cover,.letter-card{transition:none!important}}
 
   </style>
@@ -548,7 +548,7 @@ body:before{
 
         <div class="world-map" aria-label="Kitaplar ve karakterler arasındaki bağlantılar">
           <div class="world-map-books">
-            <a class="world-book-node" href="#kitaplar" aria-label="Kırık Pusula kitabını incele">
+            <a class="world-book-node" href="#kitaplar" data-book-index="0" aria-label="Kırık Pusula kitabını incele">
               <span class="world-book-cover"><img src="assets/kirik-pusula.jpg" alt="Kırık Pusula kitap kapağı" loading="lazy"></span>
               <span class="world-book-copy">
                 <span class="world-order">01 · BİRİNCİ KİTAP</span>
@@ -564,7 +564,7 @@ body:before{
               <span class="world-core-caption">Yırtılmış Günlüğün İçindekiler</span>
             </div>
 
-            <a class="world-book-node" href="#kitaplar" aria-label="Ölüm Nefesi kitabını incele">
+            <a class="world-book-node" href="#kitaplar" data-book-index="1" aria-label="Ölüm Nefesi kitabını incele">
               <span class="world-book-cover"><img src="assets/olum-nefesi.jpg" alt="Ölüm Nefesi kitap kapağı" loading="lazy"></span>
               <span class="world-book-copy">
                 <span class="world-order">02 · İKİNCİ KİTAP</span>
@@ -789,6 +789,9 @@ body:before{
     startX = null;
   }, {passive:true});
   show(0);
+  document.querySelectorAll(".world-book-node").forEach(node => {
+    node.addEventListener("click", () => show(Number(node.dataset.bookIndex || 0)));
+  });
 })();
 </script>
 
