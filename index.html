@@ -53,7 +53,12 @@
     .book p{font-size:12px;color:var(--muted);margin:16px 0 20px}
     .buy{display:inline-block;padding:12px 15px;background:var(--burgundy);color:#fff;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
     .buy:hover{background:#a34a5d;color:#fff}
-    .about{max-width:760px;margin:auto;text-align:center}
+    .about{max-width:980px;margin:auto;display:grid;grid-template-columns:minmax(250px,360px) minmax(0,1fr);gap:clamp(28px,5vw,68px);align-items:center;text-align:left}
+    .about-photo-wrap{width:100%;max-width:360px;margin:auto}
+    .about-photo-frame{padding:9px;background:linear-gradient(145deg,#231a1e,#141316);border:1px solid rgba(216,198,165,.28);box-shadow:0 24px 58px rgba(0,0,0,.3)}
+    .about-photo{display:block;width:100%;height:auto;aspect-ratio:420/748;object-fit:cover;object-position:center}
+    .about-photo-caption{display:block;margin-top:13px;color:var(--champagne);font-size:9px;letter-spacing:.22em;text-align:center}
+    .about-copy{min-width:0}
     .about h2{font-size:clamp(42px,5vw,58px);margin:12px 0 20px}
     .about p{color:#bdb6ac;font-size:14px;line-height:2}
     .note{margin-top:25px;color:var(--champagne);font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
@@ -63,7 +68,7 @@
       .wrap{width:min(100% - 30px,560px)} header{height:auto;padding:20px 0;align-items:flex-start;gap:15px;flex-direction:column}
       nav{gap:18px;flex-wrap:wrap;font-size:10px}.hero{grid-template-columns:1fr;gap:35px;padding:58px 0}
       .hero-art{max-width:510px;margin:auto}.hero-art img{max-height:470px}
-      .section{padding:65px 0}.books{grid-template-columns:1fr}.book{grid-template-columns:minmax(115px,.8fr) 1fr;gap:18px;padding:16px}
+      .section{padding:65px 0}.about{grid-template-columns:1fr;gap:30px;text-align:center}.about-photo-wrap{max-width:320px}.about-copy{max-width:620px;margin:auto}.books{grid-template-columns:1fr}.book{grid-template-columns:minmax(115px,.8fr) 1fr;gap:18px;padding:16px}
       .book img{height:275px}.book h3{font-size:33px}
     }
     @media(max-width:390px){.book{grid-template-columns:1fr}.book img{height:350px;object-fit:contain;background:#0d0d0d}.book-copy{text-align:center}}
@@ -519,18 +524,6 @@ to{transform:translate3d(0,4%,0)}}
 .reader-consent{display:flex;align-items:flex-start;gap:10px;color:#bdb6ac!important;font-size:10px!important;letter-spacing:0!important;text-transform:none!important;line-height:1.7}
 .reader-consent input{flex:0 0 16px;width:16px!important;height:16px;margin:2px 0 0!important;padding:0!important;accent-color:var(--burgundy)}
 .reader-consent span{display:block}
-.journal-entry{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(25px,4vw,54px);max-width:1000px;margin:0 auto;padding:clamp(20px,3vw,38px);background:linear-gradient(145deg,#21191d,#141316);border:1px solid rgba(216,198,165,.22);box-shadow:0 22px 55px rgba(0,0,0,.22)}
-.journal-entry-art{position:relative;display:grid;place-items:center;min-height:350px;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,rgba(166,77,96,.34),transparent 56%),linear-gradient(145deg,#281820,#100e11);border:1px solid rgba(216,198,165,.2)}
-.journal-entry-art:before,.journal-entry-art:after{content:"";position:absolute;width:190px;height:260px;border:1px solid rgba(216,198,165,.24);transform:rotate(-8deg)}
-.journal-entry-art:after{transform:rotate(7deg);border-color:rgba(166,77,96,.48)}
-.journal-initial{position:relative;z-index:1;color:var(--champagne);font:italic 150px/.9 "Cormorant Garamond",serif;text-shadow:0 10px 34px #0009}
-.journal-art-caption{position:absolute;bottom:20px;color:#b49d88;font-size:8px;letter-spacing:.25em}
-.journal-entry-copy{align-self:center}
-.journal-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--burgundy-light);font-size:8px;letter-spacing:.17em}
-.journal-meta time{color:var(--champagne)}
-.journal-entry-copy h3{margin:17px 0;color:var(--cream);font-size:clamp(32px,4vw,43px);line-height:1.08}
-.journal-entry-copy p{color:#bcb4ae;font-size:13px;line-height:2}
-.journal-entry-copy blockquote{margin:22px 0 0;color:var(--champagne);font:italic 23px/1.4 "Cormorant Garamond",serif}
 #scroll-progress{position:fixed;top:0;left:0;width:0;height:3px;z-index:10001;background:linear-gradient(90deg,var(--burgundy),var(--champagne));box-shadow:0 0 10px rgba(216,198,165,.3);pointer-events:none}
 #pointer-glow{position:fixed;top:0;left:0;width:360px;height:360px;z-index:0;pointer-events:none;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(166,77,96,.11) 0%,rgba(216,198,165,.045) 25%,transparent 68%);mix-blend-mode:screen}
 .wrap{position:relative;z-index:1}
@@ -540,9 +533,7 @@ to{transform:translate3d(0,4%,0)}}
 @media(max-width:900px){
  .excerpt-shell{grid-template-columns:190px minmax(0,1fr);gap:25px;padding:22px}
  .excerpt-cover-frame{width:170px}.excerpt-cover-frame img{height:230px}
- .journal-entry{grid-template-columns:220px minmax(0,1fr)}
- .journal-entry-art{min-height:300px}
- .review-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.review-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:760px){
  nav{width:100%;gap:18px;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:5px 0 9px;scrollbar-width:thin}
@@ -565,10 +556,6 @@ to{transform:translate3d(0,4%,0)}}
  .excerpt-panel .excerpt-final-line{font-size:21px}
  .review-list{grid-template-columns:1fr}
  .review-card{padding:20px}
- .journal-entry{grid-template-columns:1fr;padding:17px;gap:20px}
- .journal-entry-art{min-height:190px}
- .journal-initial{font-size:112px}
- .journal-entry-copy p{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){
  .js [data-reveal]{opacity:1;transform:none;transition:none}
@@ -615,7 +602,6 @@ to{transform:translate3d(0,4%,0)}}
         <a href="#okur-defteri">Okur defteri</a>
         <a href="#yorumlar">Okur yorumları</a>
         <a href="#karakterler">Karakterler</a>
-        <a href="#yazar-gunlugu">Yazar günlüğü</a>
         <a href="#hakkimda">Hakkımda</a>
         <a href="#iletisim">İletişim</a>
       </nav>
@@ -927,34 +913,22 @@ to{transform:translate3d(0,4%,0)}}
       </section>
 
 
-      <section class="section journal-section" id="yazar-gunlugu">
-        <div class="section-head">
-          <div class="eyebrow">Yazarın günlüğü · İlk kayıt</div>
-          <h2>Yazının <em>başladığı yer</em></h2>
-          <p>Hikâyelerin arkasında kalan küçük notlar, başlangıçlar ve yazma yolculuğundan izler.</p>
-        </div>
-        <article class="journal-entry" data-reveal>
-          <div class="journal-entry-art" aria-hidden="true">
-            <span class="journal-initial">E</span>
-            <span class="journal-art-caption">İLK SAYFA</span>
-          </div>
-          <div class="journal-entry-copy">
-            <div class="journal-meta"><time datetime="2026-12-30">30 Aralık 2026</time><span>YAZARIN NOT DEFTERİ · 01</span></div>
-            <h3>İlk satırlar, on üç yaşında</h3>
-            <p>Yazmaya başladığımda on üç yaşındaydım. İçimde birikenleri kendime sığdıramadığım bir dönemden geçiyordum. Wattpad'de açtığım ilk sayfa, benim için yalnızca bir hikâye paylaşma yeri değildi; kelimelerle kendime alan açtığım bir yerdi.</p>
-            <p>Zamanla o ilk satırlar, kendi karakterlerimi ve dünyalarımı kurduğum uzun bir yolculuğa dönüştü. <em>Kırık Pusula</em> ve <em>Ölüm Nefesi</em> de bu yolculuğun okurlarımla buluşan iki durağı oldu.</p>
-            <p>Yazmak benim için hâlâ kendimi ifade etmenin, iç dünyamı anlamlandırmanın ve bazen yeniden başlamanın bir yolu. Bu defterde yazma sürecimden notları, yeni fikirleri ve hikâyelerin arkasında kalan küçük ayrıntıları paylaşacağım.</p>
-            <blockquote>“Yazmak beni, kendimi iyileştirdi.”</blockquote>
-          </div>
-        </article>
-      </section>
+      
 
-      <section class="section" id="hakkimda">
+      <section class="section about-section" id="hakkimda">
         <div class="about">
-          <div class="eyebrow">Yazar hakkında</div>
-          <h2>Ece Bozkurt</h2>
+          <div class="about-photo-wrap" data-reveal>
+            <div class="about-photo-frame">
+              <img class="about-photo" src="assets/ece-bozkurt-portrait.webp" alt="Yazar Ece Bozkurt" loading="lazy" decoding="async">
+            </div>
+            <span class="about-photo-caption">ECE BOZKURT · YAZAR</span>
+          </div>
+          <div class="about-copy" data-reveal>
+            <h2>Ece Bozkurt</h2>
           <p>Ece Bozkurt, yazarlık yolculuğuna henüz 13 yaşındayken Wattpad platformunda başladı. Kendi iç dünyasının kendisine sığmadığı, kelimelere ve hikâyelere sığınma ihtiyacı duyduğu bir dönemde yazmaya yöneldi. Hayatının zor zamanlarında kaleme aldığı ilk satırlar, zamanla romanlara dönüşürken yazmak onun için kendini keşfetmenin ve iyileştirmenin bir yolu hâline geldi.</p><p>Lise yıllarında başlayan bu yolculuk, zamanla kendi karakterlerini, dünyalarını ve hikâyelerini kurduğu bir yazarlık serüvenine dönüştü. Bugün yazmak, Bozkurt için hâlâ bir iyileşme alanı olmasının yanı sıra kendini ifade etmenin, dünyayı anlamlandırmanın ve kurduğu hikâyeler aracılığıyla başkalarının dünyasına dokunmanın bir yolu.</p><p><em>Yırtılmış Günlüğün İçindekiler</em> serisinin <strong>Kırık Pusula</strong> ve <strong>Ölüm Nefesi</strong> adlı kitaplarıyla okurlarıyla buluşan yazar, kelimelerin taşıdığı gücü ve hikâyelerin insanlarda bırakabileceği izleri keşfetmeye devam ediyor.</p>
           <div class="note">“Kendi iç dünyam kendime sığmadığında yazmaya başladım.”</div>
+        
+          </div>
         </div>
       </section>
 
@@ -1191,7 +1165,7 @@ to{transform:translate3d(0,4%,0)}}
       });
   }
 
-  const revealTargets = document.querySelectorAll('.section-head, .book, .world-book-node, .character-card, .feature-panel, .excerpt-shell, .review-empty, .journal-entry');
+  const revealTargets = document.querySelectorAll('.section-head, .book, .world-book-node, .character-card, .feature-panel, .excerpt-shell, .review-empty');
   function addReveal(element) {
     if (!element.hasAttribute('data-reveal')) element.setAttribute('data-reveal', '');
     if (observer) observer.observe(element);
