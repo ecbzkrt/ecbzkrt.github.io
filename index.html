@@ -335,7 +335,7 @@ body:before{
 /* Yeni etkileşimler: günlük, evren haritası, gizli oda ve okur defteri */
 #diary-intro{position:fixed;inset:0;z-index:9999;overflow:hidden;background:#100e10;opacity:1;visibility:visible;transition:opacity .95s ease,visibility .95s ease}
 #diary-intro.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-.intro-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center;transform:none;animation:none}
+.intro-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center;transform:none;animation:none}
 #diary-intro:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,7,9,.96) 0%,rgba(12,9,11,.88) 24%,rgba(15,10,12,.48) 48%,rgba(14,10,12,.04) 78%),linear-gradient(0deg,rgba(10,8,10,.35),transparent 42%);pointer-events:none}
 
 .intro-content{position:absolute;z-index:2;left:clamp(28px,8vw,130px);top:50%;width:min(500px,42vw);transform:translateY(-50%);text-align:left;animation:introContentIn 1.2s .15s both}
@@ -350,12 +350,12 @@ body:before{
 .diary-skip:hover:after{transform:translate(3px,-3px)}
 .intro-signature{display:block;margin-top:25px;color:rgba(226,211,195,.5);font:italic 16px "Cormorant Garamond",serif;letter-spacing:.1em}
 #diary-intro.is-leaving{opacity:0;visibility:hidden}
-#diary-intro.is-leaving .intro-hero-image{transform:none}
+#diary-intro.is-leaving .intro-hero-video{transform:none}
 to{transform:scale(1.09) translate3d(-1.2%,.5%,0)}}
 to{transform:translate3d(0,4%,0)}}
 @keyframes introContentIn{from{opacity:0;transform:translate3d(-18px,calc(-50% + 12px),0)}to{opacity:1;transform:translate3d(0,-50%,0)}}
 @media(max-width:760px){
- .intro-hero-image{object-position:70% center}
+ .intro-hero-video{object-position:70% center}
  #diary-intro:before{background:linear-gradient(180deg,rgba(9,7,9,.06) 0%,rgba(9,7,9,.03) 32%,rgba(10,8,10,.36) 55%,rgba(10,8,10,.94) 100%),linear-gradient(90deg,rgba(12,9,11,.18),transparent 65%)}
  .intro-content{top:auto;bottom:clamp(30px,8vh,72px);left:22px;right:22px;width:auto;transform:none;text-align:center;animation:introContentInMobile 1.1s .12s both}
  .intro-eyebrow{margin-bottom:13px;font-size:8px;letter-spacing:.22em}
@@ -367,7 +367,7 @@ to{transform:translate3d(0,4%,0)}}
 }
 @keyframes introContentInMobile{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
 @media(prefers-reduced-motion:reduce){
- .intro-hero-image,#diary-intro:after,.intro-content{animation:none!important}
+ .intro-hero-video,#diary-intro:after,.intro-content{animation:none!important}
  .diary-skip,#diary-intro{transition:none!important}
 }
 .world-section{position:relative;overflow:hidden}
@@ -568,7 +568,9 @@ to{transform:translate3d(0,4%,0)}}
   <div id="scroll-progress" aria-hidden="true"></div>
   <div id="pointer-glow" aria-hidden="true"></div>
   <div id="diary-intro" aria-label="Eliza ve Eallard karşılama ekranı">
-    <img class="intro-hero-image" src="assets/eliza-eallard-opening-v2.webp" alt="Eliza ve Eallard yağmur altında birbirlerine yakın dururken" fetchpriority="high" decoding="async">
+    <video class="intro-hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/eliza-eallard-opening-v2.webp" aria-hidden="true" tabindex="-1">
+      <source src="assets/eliza-eallard-opening.mp4" type="video/mp4">
+    </video>
     <div class="intro-content">
       <p class="intro-eyebrow">Kırık Pusula evreninden</p>
       <h1 class="intro-title">Eliza <span>&amp; Eallard</span></h1>
@@ -1024,15 +1026,33 @@ to{transform:translate3d(0,4%,0)}}
 (() => {
   const intro = document.getElementById('diary-intro');
   const skip = document.getElementById('diary-skip');
+  const bgVideo = intro ? intro.querySelector(".intro-hero-video") : null;
+  const reduceMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
   const closeIntro = () => {
     intro.classList.add('is-leaving');
     try { sessionStorage.setItem('eceElizaEallardSeen','1'); } catch(e) {}
-    window.setTimeout(() => intro.classList.add('is-hidden'), 900);
+    window.setTimeout(() => { intro.classList.add('is-hidden'); if (bgVideo) bgVideo.pause(); }, 900);
   };
   let seen = false;
   try { seen = sessionStorage.getItem('eceElizaEallardSeen') === '1'; } catch(e) {}
-  if (seen) intro.classList.add('is-hidden');
-  else window.setTimeout(() => intro.classList.add('is-ready'), 120);
+  if (seen) {
+    intro.classList.add('is-hidden');
+    if (bgVideo) bgVideo.pause();
+  } else {
+    if (bgVideo && !reduceMotionPreference.matches) {
+      const playAttempt = bgVideo.play();
+      if (playAttempt && typeof playAttempt.catch === 'function') playAttempt.catch(() => {});
+    }
+    window.setTimeout(() => intro.classList.add('is-ready'), 120);
+  }
+  reduceMotionPreference.addEventListener?.('change', event => {
+    if (!bgVideo) return;
+    if (event.matches) bgVideo.pause();
+    else if (!seen && !intro.classList.contains('is-hidden')) {
+      const playAttempt = bgVideo.play();
+      if (playAttempt && typeof playAttempt.catch === 'function') playAttempt.catch(() => {});
+    }
+  });
   skip.addEventListener('click', closeIntro);
   const modal = document.getElementById('secret-modal');
   document.getElementById('secret-trigger').addEventListener('click', () => modal.classList.add('is-open'));
