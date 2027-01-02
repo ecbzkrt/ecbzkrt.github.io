@@ -256,6 +256,12 @@ body:before{
 .active-buy{background:var(--burgundy);color:#fff0e8;border:1px solid rgba(216,198,165,.22);padding:14px 18px;letter-spacing:.13em}
 .active-buy:hover{background:#914052;color:#fff}
 .active-buy span{color:var(--champagne);padding-left:8px}
+
+.active-sales{display:flex;flex-wrap:wrap;align-items:center;gap:9px;min-width:0}
+.sale-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:13px 14px;border:1px solid rgba(216,198,165,.28);background:rgba(25,24,29,.72);color:#eee9e1;font-size:9px;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.sale-link:hover{background:rgba(118,45,59,.34);border-color:var(--champagne);color:#fff}
+.sale-link span{color:var(--champagne);font-size:11px}
+
 .gallery-count{display:flex;align-items:center;gap:12px;color:#cfc2b2;font-size:11px;letter-spacing:.18em;white-space:nowrap}
 .gallery-count i{display:block;width:28px;height:1px;background:var(--champagne);opacity:.55}
 .gallery-count .current-count{color:var(--champagne);font-size:15px}
@@ -301,7 +307,10 @@ body:before{
  .active-title{font-size:49px}
  .active-quote{font-size:21px;text-align:left;margin:20px 0 15px}
  .active-description{text-align:left;font-size:12px}
- .active-bottom{flex-direction:column;margin-top:20px}
+ .active-bottom{flex-direction:column;align-items:stretch;margin-top:20px}
+ .active-sales{justify-content:center;width:100%;gap:8px}
+ .active-sales .buy,.active-sales .sale-link{flex:1 1 118px;justify-content:center;padding:12px 9px;font-size:9px}
+ .gallery-count{align-self:center}
  .side-book{display:none}
  .gallery-arrow{top:29%;width:40px;height:40px;background:rgba(18,17,21,.9)}
  .gallery-prev{left:3px}.gallery-next{right:3px}
@@ -652,7 +661,11 @@ to{transform:translate3d(0,4%,0)}}
           <div class="active-description-label">SPOILER VERMEDEN KISA ÖZET</div>
           <p class="active-description">Genç doktor Norris Chico, yeni başladığı hastanede karşılaştığı Clara Single'ın geçmişine dair tuhaf bir ayrıntıyla karşılaşır: Clara, kayıp bir günlükten söz etmektedir. Bu günlük etrafında beliren zarflar ve cevapsız sorular, Norris'i yalnızca bir hastanın hikâyesine değil, kendi geçmişine uzanan bir araştırmanın içine çeker. Hafıza, aile bağları ve kimlik üzerine kurulu Kırık Pusula, okuru geçmişin hangi parçalarının unutulabileceğini ve hangilerinin iz bırakmaya devam ettiğini sorgulayan gizemli bir yolculuğa davet eder.</p>
           <div class="active-bottom">
-            <a class="buy active-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KİTABI KEŞFET <span>↗</span></a>
+            <div class="active-sales" aria-label="Kitabı satın alabileceğin mağazalar">
+              <a class="buy active-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KAKTÜS SANAT <span>↗</span></a>
+              <a class="sale-link" data-sale="bkm" href="https://www.bkmkitap.com/kirik-pusula-1002630?utm_source=1000kitap&amp;utm_medium=alisveris&amp;utm_campaign=fiyat_1_9786255755841" target="_blank" rel="noopener noreferrer">BKM KİTAP <span>↗</span></a>
+              <a class="sale-link" data-sale="kitapsepeti" href="https://www.kitapsepeti.com/kirik-pusula-602186?utm_source=1000kitap&amp;utm_medium=alisveris&amp;utm_campaign=fiyat_3_9786255755841" target="_blank" rel="noopener noreferrer">KİTAPSEPETİ <span>↗</span></a>
+            </div>
             <div class="gallery-count"><span class="current-count">01</span><i></i><span>02</span></div>
           </div>
         </div>
@@ -961,14 +974,22 @@ to{transform:translate3d(0,4%,0)}}
       cover:"assets/kirik-pusula.jpg", alt:"Kırık Pusula kitap kapağı",
       quote:"“Bazı anılar silinir, bazılarıysa en derine saklanır.”",
       description:"Genç doktor Norris Chico, yeni başladığı hastanede karşılaştığı Clara Single'ın geçmişine dair tuhaf bir ayrıntıyla karşılaşır: Clara, kayıp bir günlükten söz etmektedir. Bu günlük etrafında beliren zarflar ve cevapsız sorular, Norris'i yalnızca bir hastanın hikâyesine değil, kendi geçmişine uzanan bir araştırmanın içine çeker. Hafıza, aile bağları ve kimlik üzerine kurulu Kırık Pusula, okuru geçmişin hangi parçalarının unutulabileceğini ve hangilerinin iz bırakmaya devam ettiğini sorgulayan gizemli bir yolculuğa davet eder.",
-      url:"https://kaktussanat.com/urun/kirik-pusula/"
+      url:"https://kaktussanat.com/urun/kirik-pusula/",
+      sales:{
+        bkm:"https://www.bkmkitap.com/kirik-pusula-1002630?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_1_9786255755841",
+        kitapsepeti:"https://www.kitapsepeti.com/kirik-pusula-602186?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_3_9786255755841"
+      }
     },
     {
       number:"02", label:"İKİNCİ KİTAP", title:"Ölüm Nefesi",
       cover:"assets/olum-nefesi.jpg", alt:"Ölüm Nefesi kitap kapağı",
       quote:"“Bazı nefesler aniden kesilmez. Yaşananın içinde ömür boyu yankılanır.”",
       description:"Aegeus, geçmişinden gelen sorular ve hayatında iz bırakan olayların ardından yeni bir döneme adım atar. Önünde duran mesele yalnızca yaşananları anlamak değil, öğrendikleriyle nasıl yaşayacağını ve kime güvenebileceğini de keşfetmektir. Dostluk, aidiyet, güven ve geçmişle yüzleşme temalarının iç içe geçtiği Ölüm Nefesi, Aegeus'un cevapların peşinde ilerlerken kendi sınırlarıyla da karşı karşıya kaldığı bir yolculuğu anlatır. Her şeyin göründüğü kadar basit olmadığı bu hikâyede, geçmişin gölgesi bugünün kararlarına eşlik eder.",
-      url:"https://kaktussanat.com/urun/olum-nefesi/"
+      url:"https://kaktussanat.com/urun/olum-nefesi/",
+      sales:{
+        bkm:"https://www.bkmkitap.com/olum-nefesi?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_1_9786255755858",
+        kitapsepeti:"https://www.kitapsepeti.com/olum-nefesi?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_3_9786255755858"
+      }
     }
   ];
   let current = 0;
@@ -976,6 +997,7 @@ to{transform:translate3d(0,4%,0)}}
   const cover = $(".active-cover"), title = $(".active-title");
   const quote = $(".active-quote"), desc = $(".active-description");
   const no = $(".active-no"), buy = $(".active-buy"), count = $(".current-count");
+  const bkmSale = $('[data-sale="bkm"]'), kitapsepetiSale = $('[data-sale="kitapsepeti"]');
   const left = $(".side-left img"), right = $(".side-right img");
   const dots = [...document.querySelectorAll(".gallery-dot")];
   const stage = $(".collection-stage");
@@ -991,7 +1013,10 @@ to{transform:translate3d(0,4%,0)}}
     cover.src = item.cover; cover.alt = item.alt;
     title.textContent = item.title; quote.textContent = item.quote;
     desc.textContent = item.description; no.innerHTML = item.number + ' <span>/</span> ' + item.label;
-    buy.href = item.url; count.textContent = item.number;
+    buy.href = item.url;
+    bkmSale.href = item.sales.bkm;
+    kitapsepetiSale.href = item.sales.kitapsepeti;
+    count.textContent = item.number;
     left.src = previous.cover; right.src = other.cover;
     dots.forEach((dot, i) => {
       dot.classList.toggle("is-active", i === current);
