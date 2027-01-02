@@ -517,6 +517,28 @@ to{transform:translate3d(0,4%,0)}}
 .excerpt-note{color:#968d87;font-size:10px;line-height:1.8;margin:15px 0 0}
 .excerpt-buy{display:inline-block;margin-top:15px;color:var(--champagne);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
 .excerpt-buy:hover{color:#fff}
+
+.excerpt-sales{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.excerpt-sales .excerpt-buy,.excerpt-sales .excerpt-sale{display:inline-flex;align-items:center;justify-content:center;margin:0;min-height:42px;padding:11px 14px;border:1px solid rgba(216,198,165,.3);background:rgba(118,45,59,.22);color:#eee9e1;font-size:9px;letter-spacing:.1em;text-align:center;text-decoration:none}
+.excerpt-sales .excerpt-buy:hover,.excerpt-sales .excerpt-sale:hover{background:rgba(118,45,59,.55);border-color:var(--champagne);color:#fff}
+.active-sales-label{margin:0 0 9px;color:var(--champagne);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.active-bottom{display:block;margin-top:27px}
+.active-sales{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;width:100%}
+.active-sales .sale-link{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-width:0;min-height:46px;padding:11px 8px;border:1px solid rgba(216,198,165,.34);background:rgba(25,24,29,.92);color:#f2ebe2;font-size:9px;font-weight:600;letter-spacing:.09em;text-align:center;white-space:normal}
+.active-sales .sale-link-primary{background:var(--burgundy);border-color:rgba(216,198,165,.42)}
+.active-sales .sale-link:hover{background:#914052;border-color:var(--champagne);color:#fff}
+.active-sales .sale-link span{color:var(--champagne);padding-left:2px}
+.active-bottom .gallery-count{margin-top:14px;justify-content:flex-end}
+@media(max-width:680px){
+ .active-bottom{display:block;margin-top:20px}
+ .active-sales{grid-template-columns:1fr;gap:8px}
+ .active-sales .sale-link{min-height:44px;font-size:10px}
+ .active-sales-label{text-align:center}
+ .active-bottom .gallery-count{justify-content:center}
+ .excerpt-sales{display:grid;grid-template-columns:1fr;gap:8px}
+ .excerpt-sales a{width:100%}
+}
+
 .excerpt-shell.is-focus{grid-template-columns:minmax(0,1fr)}
 .excerpt-shell.is-focus .excerpt-sidebar{display:none}
 .excerpt-shell.is-focus .excerpt-paper{max-width:860px;margin:auto}
@@ -661,8 +683,9 @@ to{transform:translate3d(0,4%,0)}}
           <div class="active-description-label">SPOILER VERMEDEN KISA ÖZET</div>
           <p class="active-description">Genç doktor Norris Chico, yeni başladığı hastanede karşılaştığı Clara Single'ın geçmişine dair tuhaf bir ayrıntıyla karşılaşır: Clara, kayıp bir günlükten söz etmektedir. Bu günlük etrafında beliren zarflar ve cevapsız sorular, Norris'i yalnızca bir hastanın hikâyesine değil, kendi geçmişine uzanan bir araştırmanın içine çeker. Hafıza, aile bağları ve kimlik üzerine kurulu Kırık Pusula, okuru geçmişin hangi parçalarının unutulabileceğini ve hangilerinin iz bırakmaya devam ettiğini sorgulayan gizemli bir yolculuğa davet eder.</p>
           <div class="active-bottom">
+            <div class="active-sales-label">SATIN ALABİLECEĞİN YERLER</div>
             <div class="active-sales" aria-label="Kitabı satın alabileceğin mağazalar">
-              <a class="buy active-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KAKTÜS SANAT <span>↗</span></a>
+              <a class="sale-link sale-link-primary" data-sale="kaktus" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KAKTÜS SANAT <span>↗</span></a>
               <a class="sale-link" data-sale="bkm" href="https://www.bkmkitap.com/kirik-pusula-1002630?utm_source=1000kitap&amp;utm_medium=alisveris&amp;utm_campaign=fiyat_1_9786255755841" target="_blank" rel="noopener noreferrer">BKM KİTAP <span>↗</span></a>
               <a class="sale-link" data-sale="kitapsepeti" href="https://www.kitapsepeti.com/kirik-pusula-602186?utm_source=1000kitap&amp;utm_medium=alisveris&amp;utm_campaign=fiyat_3_9786255755841" target="_blank" rel="noopener noreferrer">KİTAPSEPETİ <span>↗</span></a>
             </div>
@@ -743,7 +766,11 @@ to{transform:translate3d(0,4%,0)}}
               </article>
             </div>
             <p class="excerpt-note">Pasajlar kitapların içinden seçilmiştir. Devamını keşfetmek için kitap sayfalarını ziyaret edebilirsin.</p>
-            <a class="excerpt-buy" id="excerpt-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">Kırık Pusula'yı keşfet ↗</a>
+            <div class="excerpt-sales" aria-label="Kitabı satın alabileceğin mağazalar">
+              <a class="excerpt-buy" id="excerpt-buy" href="https://kaktussanat.com/urun/kirik-pusula/" target="_blank" rel="noopener noreferrer">KAKTÜS SANAT ↗</a>
+              <a class="excerpt-sale" id="excerpt-bkm" href="https://www.bkmkitap.com/kirik-pusula-1002630?utm_source=1000kitap&amp;utm_medium=alisveris&amp;utm_campaign=fiyat_1_9786255755841" target="_blank" rel="noopener noreferrer">BKM KİTAP ↗</a>
+              <a class="excerpt-sale" id="excerpt-kitapsepeti" href="https://www.kitapsepeti.com/kirik-pusula-602186?utm_source=1000kitap&amp;utm_medium=alisveris&amp;utm_campaign=fiyat_3_9786255755841" target="_blank" rel="noopener noreferrer">KİTAPSEPETİ ↗</a>
+            </div>
           </div>
         </div>
       </section>
@@ -976,6 +1003,7 @@ to{transform:translate3d(0,4%,0)}}
       description:"Genç doktor Norris Chico, yeni başladığı hastanede karşılaştığı Clara Single'ın geçmişine dair tuhaf bir ayrıntıyla karşılaşır: Clara, kayıp bir günlükten söz etmektedir. Bu günlük etrafında beliren zarflar ve cevapsız sorular, Norris'i yalnızca bir hastanın hikâyesine değil, kendi geçmişine uzanan bir araştırmanın içine çeker. Hafıza, aile bağları ve kimlik üzerine kurulu Kırık Pusula, okuru geçmişin hangi parçalarının unutulabileceğini ve hangilerinin iz bırakmaya devam ettiğini sorgulayan gizemli bir yolculuğa davet eder.",
       url:"https://kaktussanat.com/urun/kirik-pusula/",
       sales:{
+        kaktus:"https://kaktussanat.com/urun/kirik-pusula/",
         bkm:"https://www.bkmkitap.com/kirik-pusula-1002630?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_1_9786255755841",
         kitapsepeti:"https://www.kitapsepeti.com/kirik-pusula-602186?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_3_9786255755841"
       }
@@ -987,6 +1015,7 @@ to{transform:translate3d(0,4%,0)}}
       description:"Aegeus, geçmişinden gelen sorular ve hayatında iz bırakan olayların ardından yeni bir döneme adım atar. Önünde duran mesele yalnızca yaşananları anlamak değil, öğrendikleriyle nasıl yaşayacağını ve kime güvenebileceğini de keşfetmektir. Dostluk, aidiyet, güven ve geçmişle yüzleşme temalarının iç içe geçtiği Ölüm Nefesi, Aegeus'un cevapların peşinde ilerlerken kendi sınırlarıyla da karşı karşıya kaldığı bir yolculuğu anlatır. Her şeyin göründüğü kadar basit olmadığı bu hikâyede, geçmişin gölgesi bugünün kararlarına eşlik eder.",
       url:"https://kaktussanat.com/urun/olum-nefesi/",
       sales:{
+        kaktus:"https://kaktussanat.com/urun/olum-nefesi/",
         bkm:"https://www.bkmkitap.com/olum-nefesi?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_1_9786255755858",
         kitapsepeti:"https://www.kitapsepeti.com/olum-nefesi?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_3_9786255755858"
       }
@@ -996,8 +1025,12 @@ to{transform:translate3d(0,4%,0)}}
   const $ = (s) => document.querySelector(s);
   const cover = $(".active-cover"), title = $(".active-title");
   const quote = $(".active-quote"), desc = $(".active-description");
-  const no = $(".active-no"), buy = $(".active-buy"), count = $(".current-count");
-  const bkmSale = $('[data-sale="bkm"]'), kitapsepetiSale = $('[data-sale="kitapsepeti"]');
+  const no = $(".active-no"), count = $(".current-count");
+  const salesLinks = {
+    kaktus: $('[data-sale="kaktus"]'),
+    bkm: $('[data-sale="bkm"]'),
+    kitapsepeti: $('[data-sale="kitapsepeti"]')
+  };
   const left = $(".side-left img"), right = $(".side-right img");
   const dots = [...document.querySelectorAll(".gallery-dot")];
   const stage = $(".collection-stage");
@@ -1013,9 +1046,9 @@ to{transform:translate3d(0,4%,0)}}
     cover.src = item.cover; cover.alt = item.alt;
     title.textContent = item.title; quote.textContent = item.quote;
     desc.textContent = item.description; no.innerHTML = item.number + ' <span>/</span> ' + item.label;
-    buy.href = item.url;
-    bkmSale.href = item.sales.bkm;
-    kitapsepetiSale.href = item.sales.kitapsepeti;
+    Object.entries(salesLinks).forEach(([store, link]) => {
+      if (link) link.href = item.sales[store];
+    });
     count.textContent = item.number;
     left.src = previous.cover; right.src = other.cover;
     dots.forEach((dot, i) => {
@@ -1111,6 +1144,8 @@ to{transform:translate3d(0,4%,0)}}
     const title = document.getElementById('excerpt-book-title');
     const subtitle = document.getElementById('excerpt-book-subtitle');
     const buy = document.getElementById('excerpt-buy');
+    const excerptBkm = document.getElementById('excerpt-bkm');
+    const excerptKitapsepeti = document.getElementById('excerpt-kitapsepeti');
     const paper = document.getElementById('excerpt-paper');
     const books = {
       kirik: {
@@ -1119,7 +1154,9 @@ to{transform:translate3d(0,4%,0)}}
         cover: 'assets/kirik-pusula.jpg',
         alt: 'Kırık Pusula kitap kapağı',
         url: 'https://kaktussanat.com/urun/kirik-pusula/',
-        cta: "Kırık Pusula'yı keşfet ↗"
+        bkm: 'https://www.bkmkitap.com/kirik-pusula-1002630?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_1_9786255755841',
+        kitapsepeti: 'https://www.kitapsepeti.com/kirik-pusula-602186?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_3_9786255755841',
+        cta: "KAKTÜS SANAT ↗"
       },
       olum: {
         title: 'Ölüm Nefesi',
@@ -1127,7 +1164,9 @@ to{transform:translate3d(0,4%,0)}}
         cover: 'assets/olum-nefesi.jpg',
         alt: 'Ölüm Nefesi kitap kapağı',
         url: 'https://kaktussanat.com/urun/olum-nefesi/',
-        cta: "Ölüm Nefesi'ni keşfet ↗"
+        bkm: 'https://www.bkmkitap.com/olum-nefesi?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_1_9786255755858',
+        kitapsepeti: 'https://www.kitapsepeti.com/olum-nefesi?utm_source=1000kitap&utm_medium=alisveris&utm_campaign=fiyat_3_9786255755858',
+        cta: "KAKTÜS SANAT ↗"
       }
     };
     function selectExcerpt(key) {
@@ -1139,6 +1178,8 @@ to{transform:translate3d(0,4%,0)}}
       subtitle.textContent = item.subtitle;
       buy.href = item.url;
       buy.textContent = item.cta;
+      excerptBkm.href = item.bkm;
+      excerptKitapsepeti.href = item.kitapsepeti;
       tabs.forEach(tab => {
         const active = tab.dataset.excerptTab === key;
         tab.classList.toggle('is-active', active);
